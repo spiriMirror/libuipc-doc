@@ -328,6 +328,12 @@
 
 ## l
 
+* [**LearningRateFeature**](classuipc_1_1diff__sim_1_1LearningRateFeature.md)
+([**uipc::diff\_sim**](namespaceuipc_1_1diff__sim.md))
+* [**LearningRateFeatureOverrider**](classuipc_1_1diff__sim_1_1LearningRateFeatureOverrider.md)
+([**uipc::diff\_sim**](namespaceuipc_1_1diff__sim.md))
+* [**LinearElasticShell**](classuipc_1_1constitution_1_1LinearElasticShell.md)
+([**uipc::constitution**](namespaceuipc_1_1constitution.md))
 * [**LinearMotor**](classuipc_1_1constitution_1_1LinearMotor.md)
 ([**uipc::constitution**](namespaceuipc_1_1constitution.md))
 * [**Logger**](classuipc_1_1Logger.md)
@@ -507,6 +513,10 @@
 ([**uipc::core::Animation**](classuipc_1_1core_1_1Animation.md))
 * [**UpdateInfo**](classuipc_1_1core_1_1Animation_1_1UpdateInfo.md)
 ([**uipc::core::Animation**](classuipc_1_1core_1_1Animation.md))
+* [**UpdateParameterFeature**](classuipc_1_1diff__sim_1_1UpdateParameterFeature.md)
+([**uipc::diff\_sim**](namespaceuipc_1_1diff__sim.md))
+* [**UpdateParameterFeatureOverrider**](classuipc_1_1diff__sim_1_1UpdateParameterFeatureOverrider.md)
+([**uipc::diff\_sim**](namespaceuipc_1_1diff__sim.md))
 * [**UrdfController**](classuipc_1_1io_1_1UrdfController.md)
 ([**uipc::io**](namespaceuipc_1_1io.md))
 * [**UrdfIO**](classuipc_1_1io_1_1UrdfIO.md)

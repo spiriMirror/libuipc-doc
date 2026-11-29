@@ -3,6 +3,20 @@
   <compounddef id="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider" kind="class" language="C++" prot="public" abstract="yes">
     <compoundname>uipc::diff_sim::AdjointMethodFeatureOverrider</compoundname>
     <sectiondef kind="public-func">
+      <memberdef kind="function" id="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1a8bf7cfbdbf27fa53ee988c11b32a1306" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type></type>
+        <definition>virtual uipc::diff_sim::AdjointMethodFeatureOverrider::~AdjointMethodFeatureOverrider</definition>
+        <argsstring>()=default</argsstring>
+        <name>~AdjointMethodFeatureOverrider</name>
+        <qualifiedname>uipc::diff_sim::AdjointMethodFeatureOverrider::~AdjointMethodFeatureOverrider</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="10" column="13"/>
+      </memberdef>
       <memberdef kind="function" id="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1a442835f4d4d43a820f92414b1391e802" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type>void</type>
         <definition>virtual void uipc::diff_sim::AdjointMethodFeatureOverrider::do_select_dofs</definition>
@@ -23,7 +37,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="10" column="18"/>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="11" column="18"/>
       </memberdef>
       <memberdef kind="function" id="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1ad1fc43296379bba0752c49811e8df174" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type>void</type>
@@ -41,7 +55,21 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="11" column="18"/>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="12" column="18"/>
+      </memberdef>
+      <memberdef kind="function" id="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1a2e6f693e63193dee899df53fd510e00f" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
+        <type>U64</type>
+        <definition>virtual U64 uipc::diff_sim::AdjointMethodFeatureOverrider::do_trajectory_version</definition>
+        <argsstring>() const</argsstring>
+        <name>do_trajectory_version</name>
+        <qualifiedname>uipc::diff_sim::AdjointMethodFeatureOverrider::do_trajectory_version</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="15" column="18" bodyfile="include/uipc/diff_sim/adjoint_method_feature.h" bodystart="15" bodyend="15"/>
       </memberdef>
       <memberdef kind="function" id="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1aea85fc6bced36be69b8f4a67f9165d06" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type>void</type>
@@ -63,18 +91,47 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="12" column="18"/>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="16" column="18"/>
+      </memberdef>
+      <memberdef kind="function" id="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1a46c4a63ad83d6386daaa680cbd0916f5" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>virtual void uipc::diff_sim::AdjointMethodFeatureOverrider::do_compute_dLdP</definition>
+        <argsstring>(backend::BufferView out_dLdP, backend::BufferView in_dLdx, bool static_case)</argsstring>
+        <name>do_compute_dLdP</name>
+        <qualifiedname>uipc::diff_sim::AdjointMethodFeatureOverrider::do_compute_dLdP</qualifiedname>
+        <param>
+          <type><ref refid="classuipc_1_1backend_1_1BufferView" kindref="compound">backend::BufferView</ref></type>
+          <declname>out_dLdP</declname>
+        </param>
+        <param>
+          <type><ref refid="classuipc_1_1backend_1_1BufferView" kindref="compound">backend::BufferView</ref></type>
+          <declname>in_dLdx</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>static_case</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="18" column="18"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="7" column="1" bodyfile="include/uipc/diff_sim/adjoint_method_feature.h" bodystart="8" bodyend="14"/>
+    <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="7" column="1" bodyfile="include/uipc/diff_sim/adjoint_method_feature.h" bodystart="8" bodyend="21"/>
     <listofallmembers>
       <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1aea85fc6bced36be69b8f4a67f9165d06" prot="public" virt="pure-virtual"><scope>uipc::diff_sim::AdjointMethodFeatureOverrider</scope><name>do_compute_dLdP</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1a46c4a63ad83d6386daaa680cbd0916f5" prot="public" virt="virtual"><scope>uipc::diff_sim::AdjointMethodFeatureOverrider</scope><name>do_compute_dLdP</name></member>
       <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1ad1fc43296379bba0752c49811e8df174" prot="public" virt="pure-virtual"><scope>uipc::diff_sim::AdjointMethodFeatureOverrider</scope><name>do_receive_dofs</name></member>
       <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1a442835f4d4d43a820f92414b1391e802" prot="public" virt="pure-virtual"><scope>uipc::diff_sim::AdjointMethodFeatureOverrider</scope><name>do_select_dofs</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1a2e6f693e63193dee899df53fd510e00f" prot="public" virt="virtual"><scope>uipc::diff_sim::AdjointMethodFeatureOverrider</scope><name>do_trajectory_version</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1a8bf7cfbdbf27fa53ee988c11b32a1306" prot="public" virt="virtual"><scope>uipc::diff_sim::AdjointMethodFeatureOverrider</scope><name>~AdjointMethodFeatureOverrider</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

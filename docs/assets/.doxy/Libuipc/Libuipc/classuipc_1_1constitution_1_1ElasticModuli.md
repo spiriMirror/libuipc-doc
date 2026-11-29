@@ -61,7 +61,7 @@
 | ---: | :--- |
 |  ElasticModuli | [**lame**](#function-lame) (Float lambda, Float mu) noexcept<br> |
 |  ElasticModuli | [**youngs\_poisson**](#function-youngs_poisson) (Float E, Float nu) <br> |
-|  ElasticModuli | [**youngs\_shear**](#function-youngs_shear) (Float E, Float G) noexcept<br> |
+|  ElasticModuli | [**youngs\_shear**](#function-youngs_shear) (Float E, Float G) <br> |
 
 
 
@@ -159,7 +159,7 @@ static ElasticModuli uipc::constitution::ElasticModuli::youngs_poisson (
 static ElasticModuli uipc::constitution::ElasticModuli::youngs_shear (
     Float E,
     Float G
-) noexcept
+) 
 ```
 
 

@@ -59,6 +59,7 @@
 |  bool | [**dump**](#function-dump) () <br> |
 |  const [**FeatureCollection**](classuipc_1_1core_1_1FeatureCollection.md) & | [**features**](#function-features) () const<br> |
 |  SizeT | [**frame**](#function-frame) () const<br> |
+|  bool | [**has\_scene**](#function-has_scene) (const [**Scene**](classuipc_1_1core_1_1Scene.md) & scene) noexcept const<br> |
 |  void | [**init**](#function-init) ([**Scene**](classuipc_1_1core_1_1Scene.md) & s) <br> |
 |  bool | [**is\_valid**](#function-is_valid) () const<br> |
 |  World & | [**operator=**](#function-operator) (const World &) = delete<br> |
@@ -205,6 +206,21 @@ const FeatureCollection & uipc::core::World::features () const
 
 ```C++
 SizeT uipc::core::World::frame () const
+```
+
+
+
+
+<hr>
+
+
+
+### function has\_scene 
+
+```C++
+bool uipc::core::World::has_scene (
+    const Scene & scene
+) noexcept const
 ```
 
 

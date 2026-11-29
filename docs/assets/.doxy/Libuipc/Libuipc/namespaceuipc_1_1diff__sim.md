@@ -33,8 +33,12 @@
 | class | [**AdjointMethodFeatureOverrider**](classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider.md) <br> |
 | class | [**EnableGradFeature**](classuipc_1_1diff__sim_1_1EnableGradFeature.md) <br> |
 | class | [**EnableGradFeatureOverrider**](classuipc_1_1diff__sim_1_1EnableGradFeatureOverrider.md) <br> |
+| class | [**LearningRateFeature**](classuipc_1_1diff__sim_1_1LearningRateFeature.md) <br> |
+| class | [**LearningRateFeatureOverrider**](classuipc_1_1diff__sim_1_1LearningRateFeatureOverrider.md) <br> |
 | class | [**ParameterCollection**](classuipc_1_1diff__sim_1_1ParameterCollection.md) <br> |
 | class | [**SparseCOOView**](classuipc_1_1diff__sim_1_1SparseCOOView.md) <br> |
+| class | [**UpdateParameterFeature**](classuipc_1_1diff__sim_1_1UpdateParameterFeature.md) <br> |
+| class | [**UpdateParameterFeatureOverrider**](classuipc_1_1diff__sim_1_1UpdateParameterFeatureOverrider.md) <br> |
 
 
 

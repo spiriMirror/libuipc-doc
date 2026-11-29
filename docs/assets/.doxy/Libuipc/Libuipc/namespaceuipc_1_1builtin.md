@@ -117,6 +117,8 @@
 |   | [**UIPC\_BUILTIN\_ATTRIBUTE**](#function-uipc_builtin_attribute) (abd\_mass) <br>`abd_mass` _&lt;Float&gt; attribute on_**meta** _. Override for the total mass used in the ABD mass matrix. When present, the backend skips mesh-based dyadic mass computation._ |
 |   | [**UIPC\_BUILTIN\_ATTRIBUTE**](#function-uipc_builtin_attribute) (abd\_mass\_x\_bar) <br>`abd_mass_x_bar` _&lt;Vector3&gt; attribute on_**meta** _. Override for the first moment of mass (m \* center\_of\_mass). Must be set together with_`abd_mass` _and_`abd_mass_x_bar_x_bar` _._ |
 |   | [**UIPC\_BUILTIN\_ATTRIBUTE**](#function-uipc_builtin_attribute) (abd\_mass\_x\_bar\_x\_bar) <br>`abd_mass_x_bar_x_bar` _&lt;Matrix3x3&gt; attribute on_**meta** _. Override for the second moment of mass tensor S. Must be set together with_`abd_mass` _and_`abd_mass_x_bar` _._ |
+|   | [**UIPC\_BUILTIN\_BACKEND**](#function-uipc_builtin_backend) (none) <br> |
+|   | [**UIPC\_BUILTIN\_BACKEND**](#function-uipc_builtin_backend) (cuda) <br> |
 
 
 
@@ -909,6 +911,36 @@ uipc::builtin::UIPC_BUILTIN_ATTRIBUTE (
 ```C++
 uipc::builtin::UIPC_BUILTIN_ATTRIBUTE (
     abd_mass_x_bar_x_bar
+) 
+```
+
+
+
+
+<hr>
+
+
+
+### function UIPC\_BUILTIN\_BACKEND 
+
+```C++
+uipc::builtin::UIPC_BUILTIN_BACKEND (
+    none
+) 
+```
+
+
+
+
+<hr>
+
+
+
+### function UIPC\_BUILTIN\_BACKEND 
+
+```C++
+uipc::builtin::UIPC_BUILTIN_BACKEND (
+    cuda
 ) 
 ```
 

@@ -57,6 +57,7 @@ Inherits the following classes: std::enable_shared_from_this< World >
 |  bool | [**dump**](#function-dump) () <br> |
 |  const [**FeatureCollection**](classuipc_1_1core_1_1FeatureCollection.md) & | [**features**](#function-features) () const<br> |
 |  SizeT | [**frame**](#function-frame) () const<br> |
+|  bool | [**has\_scene**](#function-has_scene) (const [**internal::Scene**](classuipc_1_1core_1_1internal_1_1Scene.md) & scene) noexcept const<br> |
 |  void | [**init**](#function-init) ([**internal::Scene**](classuipc_1_1core_1_1internal_1_1Scene.md) & s) <br> |
 |  bool | [**is\_valid**](#function-is_valid) () const<br> |
 |  bool | [**recover**](#function-recover) (SizeT aim\_frame=~0ull) <br> |
@@ -155,6 +156,21 @@ const FeatureCollection & uipc::core::internal::World::features () const
 
 ```C++
 SizeT uipc::core::internal::World::frame () const
+```
+
+
+
+
+<hr>
+
+
+
+### function has\_scene 
+
+```C++
+inline bool uipc::core::internal::World::has_scene (
+    const internal::Scene & scene
+) noexcept const
 ```
 
 

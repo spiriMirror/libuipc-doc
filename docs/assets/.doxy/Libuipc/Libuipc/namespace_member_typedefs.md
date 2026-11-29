@@ -43,11 +43,17 @@
 ## m
 
 * **Matrix12x12** ([**uipc**](namespaceuipc.md))
+* **Matrix12x12i** ([**uipc**](namespaceuipc.md))
 * **Matrix2x2** ([**uipc**](namespaceuipc.md))
+* **Matrix2x2i** ([**uipc**](namespaceuipc.md))
 * **Matrix3x3** ([**uipc**](namespaceuipc.md))
+* **Matrix3x3i** ([**uipc**](namespaceuipc.md))
 * **Matrix4x4** ([**uipc**](namespaceuipc.md))
+* **Matrix4x4i** ([**uipc**](namespaceuipc.md))
 * **Matrix6x6** ([**uipc**](namespaceuipc.md))
+* **Matrix6x6i** ([**uipc**](namespaceuipc.md))
 * **Matrix9x9** ([**uipc**](namespaceuipc.md))
+* **Matrix9x9i** ([**uipc**](namespaceuipc.md))
 * **MatrixX** ([**uipc**](namespaceuipc.md))
 
 
@@ -88,6 +94,7 @@
 ## v
 
 * **Vector12** ([**uipc**](namespaceuipc.md))
+* **Vector12i** ([**uipc**](namespaceuipc.md))
 * **Vector2** ([**uipc**](namespaceuipc.md))
 * **Vector2i** ([**uipc**](namespaceuipc.md))
 * **Vector3** ([**uipc**](namespaceuipc.md))
@@ -95,7 +102,9 @@
 * **Vector4** ([**uipc**](namespaceuipc.md))
 * **Vector4i** ([**uipc**](namespaceuipc.md))
 * **Vector6** ([**uipc**](namespaceuipc.md))
+* **Vector6i** ([**uipc**](namespaceuipc.md))
 * **Vector9** ([**uipc**](namespaceuipc.md))
+* **Vector9i** ([**uipc**](namespaceuipc.md))
 * **VectorX** ([**uipc**](namespaceuipc.md))
 * **VectorXi** ([**uipc**](namespaceuipc.md))
 * **VectorXi64** ([**uipc**](namespaceuipc.md))

@@ -3,6 +3,7 @@
   <compounddef id="classuipc_1_1constitution_1_1NeoHookeanShell" kind="class" language="C++" prot="public">
     <compoundname>uipc::constitution::NeoHookeanShell</compoundname>
     <basecompoundref refid="classuipc_1_1constitution_1_1FiniteElementConstitution" prot="public" virt="non-virtual">uipc::constitution::FiniteElementConstitution</basecompoundref>
+    <derivedcompoundref refid="classuipc_1_1constitution_1_1LinearElasticShell" prot="public" virt="non-virtual">uipc::constitution::LinearElasticShell</derivedcompoundref>
     <sectiondef kind="private-type">
       <memberdef kind="typedef" id="classuipc_1_1constitution_1_1NeoHookeanShell_1ae438642124750a16fdebd0fec1dde779" prot="private" static="no">
         <type><ref refid="classuipc_1_1constitution_1_1FiniteElementConstitution" kindref="compound">FiniteElementConstitution</ref></type>
@@ -113,6 +114,7 @@
         <name>get_uid</name>
         <qualifiedname>uipc::constitution::NeoHookeanShell::get_uid</qualifiedname>
         <reimplements refid="classuipc_1_1constitution_1_1IConstitution_1ac17ea7e97fecab5d801aade4815d2ee3">get_uid</reimplements>
+        <reimplementedby refid="classuipc_1_1constitution_1_1LinearElasticShell_1acdfc5e2b061cfbc7ffad778d007299a0">get_uid</reimplementedby>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
@@ -136,6 +138,12 @@
       <node id="3">
         <label>uipc::constitution::IConstitution</label>
         <link refid="classuipc_1_1constitution_1_1IConstitution"/>
+      </node>
+      <node id="4">
+        <label>uipc::constitution::LinearElasticShell</label>
+        <link refid="classuipc_1_1constitution_1_1LinearElasticShell"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
       </node>
       <node id="1">
         <label>uipc::constitution::NeoHookeanShell</label>

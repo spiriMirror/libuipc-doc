@@ -16,6 +16,7 @@
 Inherits the following classes: [uipc::constitution::FiniteElementConstitution](classuipc_1_1constitution_1_1FiniteElementConstitution.md)
 
 
+Inherited by the following classes: [uipc::constitution::LinearElasticShell](classuipc_1_1constitution_1_1LinearElasticShell.md)
 
 
 

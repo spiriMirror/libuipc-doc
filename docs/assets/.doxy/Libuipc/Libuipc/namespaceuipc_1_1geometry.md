@@ -161,6 +161,7 @@
 |  UIPC\_GEOMETRY\_API bool | [**tri\_edge\_intersect**](#function-tri_edge_intersect) (const Vector3 & T0, const Vector3 & T1, const Vector3 & T2, const Vector3 & E0, const Vector3 & E1) <br>_Check if a triangle and an edge intersect._  |
 |  UIPC\_GEOMETRY\_API [**SimplicialComplex**](classuipc_1_1geometry_1_1SimplicialComplex.md) | [**trimesh**](#function-trimesh) (span&lt; const Vector3 &gt; Vs, span&lt; const Vector3i &gt; Fs) <br>_Create a simplicial complex from a triangle mesh._  |
 |  UIPC\_GEOMETRY\_API [**SimplicialComplex**](classuipc_1_1geometry_1_1SimplicialComplex.md) | [**trimesh**](#function-trimesh) (span&lt; const Vector3 &gt; Vs, span&lt; const Vector4i &gt; Fs) <br>_Create a 2D simplicial complex from a quad mesh (4-sided polygons)._  |
+|  Vector3 UIPC\_GEOMETRY\_API | [**unit\_halfplane\_normal**](#function-unit_halfplane_normal) (const Vector3 & normal) <br>_Normalize a finite, nonzero half-plane normal, independent of its scale._  |
 
 
 
@@ -1683,6 +1684,22 @@ UIPC_GEOMETRY_API SimplicialComplex uipc::geometry::trimesh (
 
 
         
+
+<hr>
+
+
+
+### function unit\_halfplane\_normal 
+
+_Normalize a finite, nonzero half-plane normal, independent of its scale._ 
+```C++
+Vector3 UIPC_GEOMETRY_API uipc::geometry::unit_halfplane_normal (
+    const Vector3 & normal
+) 
+```
+
+
+
 
 <hr>
 

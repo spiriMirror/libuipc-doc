@@ -98,9 +98,11 @@ Inherits the following classes: [uipc::core::Feature](classuipc_1_1core_1_1Featu
 | Type | Name |
 | ---: | :--- |
 |   | [**AdjointMethodFeature**](#function-adjointmethodfeature) (S&lt; [**AdjointMethodFeatureOverrider**](classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider.md) &gt; overrider) <br> |
-|  void | [**compute\_dLdP**](#function-compute_dldp) ([**backend::BufferView**](classuipc_1_1backend_1_1BufferView.md) out\_dLdP, [**backend::BufferView**](classuipc_1_1backend_1_1BufferView.md) in\_dLdX) <br>_Computes the gradient of the loss with respect to the parameters._  |
+|  void | [**compute\_dLdP**](#function-compute_dldp-12) ([**backend::BufferView**](classuipc_1_1backend_1_1BufferView.md) out\_dLdP, [**backend::BufferView**](classuipc_1_1backend_1_1BufferView.md) in\_dLdX) <br>_Computes the gradient of the loss with respect to the parameters._  |
+|  void | [**compute\_dLdP**](#function-compute_dldp-22) ([**backend::BufferView**](classuipc_1_1backend_1_1BufferView.md) out\_dLdP, [**backend::BufferView**](classuipc_1_1backend_1_1BufferView.md) in\_dLdX, bool static\_case) <br> |
 |  void | [**receive\_dofs**](#function-receive_dofs) ([**backend::BufferView**](classuipc_1_1backend_1_1BufferView.md) out\_Dofs) <br>_Receives the selected degrees of freedom for all frames._  |
 |  void | [**select\_dofs**](#function-select_dofs) (SizeT frame, [**backend::BufferView**](classuipc_1_1backend_1_1BufferView.md) in\_SDI) <br>_Selects the degrees of freedom from the given indices for the given frame._  |
+|  U64 | [**trajectory\_version**](#function-trajectory_version) () const<br>_Changes when recorded equations, parameters or selected outputs change. Repeated backward calls on the same trajectory keep the version._  |
 
 
 
@@ -238,7 +240,7 @@ uipc::diff_sim::AdjointMethodFeature::AdjointMethodFeature (
 
 
 
-### function compute\_dLdP 
+### function compute\_dLdP [1/2]
 
 _Computes the gradient of the loss with respect to the parameters._ 
 ```C++
@@ -262,6 +264,23 @@ void uipc::diff_sim::AdjointMethodFeature::compute_dLdP (
 
 
         
+
+<hr>
+
+
+
+### function compute\_dLdP [2/2]
+
+```C++
+void uipc::diff_sim::AdjointMethodFeature::compute_dLdP (
+    backend::BufferView out_dLdP,
+    backend::BufferView in_dLdX,
+    bool static_case
+) 
+```
+
+
+
 
 <hr>
 
@@ -323,6 +342,20 @@ void uipc::diff_sim::AdjointMethodFeature::select_dofs (
 
 
         
+
+<hr>
+
+
+
+### function trajectory\_version 
+
+_Changes when recorded equations, parameters or selected outputs change. Repeated backward calls on the same trajectory keep the version._ 
+```C++
+U64 uipc::diff_sim::AdjointMethodFeature::trajectory_version () const
+```
+
+
+
 
 <hr>
 

@@ -59,6 +59,7 @@
 | class | [**InterAffineBodyExtraConstitution**](classuipc_1_1constitution_1_1InterAffineBodyExtraConstitution.md) <br> |
 | class | [**InterPrimitiveConstitution**](classuipc_1_1constitution_1_1InterPrimitiveConstitution.md) <br> |
 | class | [**KirchhoffRodBending**](classuipc_1_1constitution_1_1KirchhoffRodBending.md) <br> |
+| class | [**LinearElasticShell**](classuipc_1_1constitution_1_1LinearElasticShell.md) <br> |
 | class | [**LinearMotor**](classuipc_1_1constitution_1_1LinearMotor.md) <br> |
 | class | [**NeoHookeanShell**](classuipc_1_1constitution_1_1NeoHookeanShell.md) <br> |
 | class | [**Particle**](classuipc_1_1constitution_1_1Particle.md) <br> |

@@ -4,13 +4,14 @@
 
 
 
-[**FileList**](files.md) **>** [**builtin**](dir_e46c520626162f9e42d80fd08f196511.md) **>** [**details**](dir_4db2109fccbcdb4025718aaa828a1196.md) **>** [**backend\_name.h**](backend__name_8h.md)
+[**FileList**](files.md) **>** [**builtin**](dir_e46c520626162f9e42d80fd08f196511.md) **>** [**backend\_name.h**](backend__name_8h.md)
 
 [Go to the source code of this file](backend__name_8h_source.md)
 
-_This file records all the built-in backend names in the libuipc specification._ [More...](#detailed-description)
 
 
+* `#include <string_view>`
+* `#include <uipc/builtin/details/backend_name.h>`
 
 
 
@@ -24,7 +25,12 @@ _This file records all the built-in backend names in the libuipc specification._
 
 
 
+## Namespaces
 
+| Type | Name |
+| ---: | :--- |
+| namespace | [**uipc**](namespaceuipc.md) <br> |
+| namespace | [**builtin**](namespaceuipc_1_1builtin.md) <br> |
 
 
 
@@ -75,40 +81,32 @@ _This file records all the built-in backend names in the libuipc specification._
 
 
 
-## Detailed Description
 
+## Macros
 
-Programmers can define their own UIPC\_BUILTIN\_BACKEND macro outside this file, and include this file to get the built-in backend names.
+| Type | Name |
+| ---: | :--- |
+| define  | [**UIPC\_BUILTIN\_BACKEND**](backend__name_8h.md#define-uipc_builtin_backend) (name) `constexpr std::string\_view name = #name`<br> |
 
+## Macro Definition Documentation
 
+
+
+
+
+### define UIPC\_BUILTIN\_BACKEND 
 
 ```C++
-#define UIPC_BUILTIN_BACKEND(name) constexpr std::string_view name = #name
-#include <pyuipc/builtin/backend_name.h>
-#undef UIPC_BUILTIN_BACKEND
+#define UIPC_BUILTIN_BACKEND (
+    name
+) `constexpr std::string_view name = #name`
 ```
 
 
 
 
-
-**Author:**
-
-MuGdxy 
-
-
-
-
-**Date:**
-
-September 2024 
-
-
-
-
-
-    
+<hr>
 
 ------------------------------
-The documentation for this class was generated from the following file `include/uipc/builtin/details/backend_name.h`
+The documentation for this class was generated from the following file `include/uipc/builtin/backend_name.h`
 

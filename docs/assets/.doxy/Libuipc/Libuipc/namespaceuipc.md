@@ -84,11 +84,17 @@
 | typedef int32\_t | [**IndexT**](#typedef-indext)  <br> |
 | typedef nlohmann::json | [**Json**](#typedef-json)  <br> |
 | typedef Matrix&lt; Float, 12, 12 &gt; | [**Matrix12x12**](#typedef-matrix12x12)  <br> |
+| typedef Matrix&lt; int32\_t, 12, 12 &gt; | [**Matrix12x12i**](#typedef-matrix12x12i)  <br> |
 | typedef Matrix&lt; Float, 2, 2 &gt; | [**Matrix2x2**](#typedef-matrix2x2)  <br> |
+| typedef Matrix&lt; int32\_t, 2, 2 &gt; | [**Matrix2x2i**](#typedef-matrix2x2i)  <br> |
 | typedef Matrix&lt; Float, 3, 3 &gt; | [**Matrix3x3**](#typedef-matrix3x3)  <br> |
+| typedef Matrix&lt; int32\_t, 3, 3 &gt; | [**Matrix3x3i**](#typedef-matrix3x3i)  <br> |
 | typedef Matrix&lt; Float, 4, 4 &gt; | [**Matrix4x4**](#typedef-matrix4x4)  <br> |
+| typedef Matrix&lt; int32\_t, 4, 4 &gt; | [**Matrix4x4i**](#typedef-matrix4x4i)  <br> |
 | typedef Matrix&lt; Float, 6, 6 &gt; | [**Matrix6x6**](#typedef-matrix6x6)  <br> |
+| typedef Matrix&lt; int32\_t, 6, 6 &gt; | [**Matrix6x6i**](#typedef-matrix6x6i)  <br> |
 | typedef Matrix&lt; Float, 9, 9 &gt; | [**Matrix9x9**](#typedef-matrix9x9)  <br> |
+| typedef Matrix&lt; int32\_t, 9, 9 &gt; | [**Matrix9x9i**](#typedef-matrix9x9i)  <br> |
 | typedef Eigen::MatrixX&lt; Float &gt; | [**MatrixX**](#typedef-matrixx)  <br> |
 | typedef Eigen::Quaternion&lt; Float &gt; | [**Quaternion**](#typedef-quaternion)  <br> |
 | typedef std::shared\_ptr&lt; T &gt; | [**S**](#typedef-s)  <br> |
@@ -99,14 +105,17 @@
 | typedef uint32\_t | [**U32**](#typedef-u32)  <br> |
 | typedef uint64\_t | [**U64**](#typedef-u64)  <br> |
 | typedef Vector&lt; Float, 12 &gt; | [**Vector12**](#typedef-vector12)  <br> |
+| typedef Vector&lt; int32\_t, 12 &gt; | [**Vector12i**](#typedef-vector12i)  <br> |
 | typedef Vector&lt; Float, 2 &gt; | [**Vector2**](#typedef-vector2)  <br> |
-| typedef Vector&lt; IndexT, 2 &gt; | [**Vector2i**](#typedef-vector2i)  <br> |
+| typedef Vector&lt; int32\_t, 2 &gt; | [**Vector2i**](#typedef-vector2i)  <br> |
 | typedef Vector&lt; Float, 3 &gt; | [**Vector3**](#typedef-vector3)  <br> |
-| typedef Vector&lt; IndexT, 3 &gt; | [**Vector3i**](#typedef-vector3i)  <br> |
+| typedef Vector&lt; int32\_t, 3 &gt; | [**Vector3i**](#typedef-vector3i)  <br> |
 | typedef Vector&lt; Float, 4 &gt; | [**Vector4**](#typedef-vector4)  <br> |
-| typedef Vector&lt; IndexT, 4 &gt; | [**Vector4i**](#typedef-vector4i)  <br> |
+| typedef Vector&lt; int32\_t, 4 &gt; | [**Vector4i**](#typedef-vector4i)  <br> |
 | typedef Vector&lt; Float, 6 &gt; | [**Vector6**](#typedef-vector6)  <br> |
+| typedef Vector&lt; int32\_t, 6 &gt; | [**Vector6i**](#typedef-vector6i)  <br> |
 | typedef Vector&lt; Float, 9 &gt; | [**Vector9**](#typedef-vector9)  <br> |
+| typedef Vector&lt; int32\_t, 9 &gt; | [**Vector9i**](#typedef-vector9i)  <br> |
 | typedef Eigen::VectorX&lt; Float &gt; | [**VectorX**](#typedef-vectorx)  <br> |
 | typedef Eigen::VectorX&lt; IndexT &gt; | [**VectorXi**](#typedef-vectorxi)  <br> |
 | typedef Eigen::VectorX&lt; I64 &gt; | [**VectorXi64**](#typedef-vectorxi64)  <br> |
@@ -354,10 +363,36 @@ using uipc::Matrix12x12 =  Matrix<Float, 12, 12>;
 
 
 
+### typedef Matrix12x12i 
+
+```C++
+using uipc::Matrix12x12i =  Matrix<int32_t, 12, 12>;
+```
+
+
+
+
+<hr>
+
+
+
 ### typedef Matrix2x2 
 
 ```C++
 using uipc::Matrix2x2 =  Matrix<Float, 2, 2>;
+```
+
+
+
+
+<hr>
+
+
+
+### typedef Matrix2x2i 
+
+```C++
+using uipc::Matrix2x2i =  Matrix<int32_t, 2, 2>;
 ```
 
 
@@ -380,10 +415,36 @@ using uipc::Matrix3x3 =  Matrix<Float, 3, 3>;
 
 
 
+### typedef Matrix3x3i 
+
+```C++
+using uipc::Matrix3x3i =  Matrix<int32_t, 3, 3>;
+```
+
+
+
+
+<hr>
+
+
+
 ### typedef Matrix4x4 
 
 ```C++
 using uipc::Matrix4x4 =  Matrix<Float, 4, 4>;
+```
+
+
+
+
+<hr>
+
+
+
+### typedef Matrix4x4i 
+
+```C++
+using uipc::Matrix4x4i =  Matrix<int32_t, 4, 4>;
 ```
 
 
@@ -406,10 +467,36 @@ using uipc::Matrix6x6 =  Matrix<Float, 6, 6>;
 
 
 
+### typedef Matrix6x6i 
+
+```C++
+using uipc::Matrix6x6i =  Matrix<int32_t, 6, 6>;
+```
+
+
+
+
+<hr>
+
+
+
 ### typedef Matrix9x9 
 
 ```C++
 using uipc::Matrix9x9 =  Matrix<Float, 9, 9>;
+```
+
+
+
+
+<hr>
+
+
+
+### typedef Matrix9x9i 
+
+```C++
+using uipc::Matrix9x9i =  Matrix<int32_t, 9, 9>;
 ```
 
 
@@ -549,6 +636,19 @@ using uipc::Vector12 =  Vector<Float, 12>;
 
 
 
+### typedef Vector12i 
+
+```C++
+using uipc::Vector12i =  Vector<int32_t, 12>;
+```
+
+
+
+
+<hr>
+
+
+
 ### typedef Vector2 
 
 ```C++
@@ -565,7 +665,7 @@ using uipc::Vector2 =  Vector<Float, 2>;
 ### typedef Vector2i 
 
 ```C++
-using uipc::Vector2i =  Vector<IndexT, 2>;
+using uipc::Vector2i =  Vector<int32_t, 2>;
 ```
 
 
@@ -591,7 +691,7 @@ using uipc::Vector3 =  Vector<Float, 3>;
 ### typedef Vector3i 
 
 ```C++
-using uipc::Vector3i =  Vector<IndexT, 3>;
+using uipc::Vector3i =  Vector<int32_t, 3>;
 ```
 
 
@@ -617,7 +717,7 @@ using uipc::Vector4 =  Vector<Float, 4>;
 ### typedef Vector4i 
 
 ```C++
-using uipc::Vector4i =  Vector<IndexT, 4>;
+using uipc::Vector4i =  Vector<int32_t, 4>;
 ```
 
 
@@ -640,10 +740,36 @@ using uipc::Vector6 =  Vector<Float, 6>;
 
 
 
+### typedef Vector6i 
+
+```C++
+using uipc::Vector6i =  Vector<int32_t, 6>;
+```
+
+
+
+
+<hr>
+
+
+
 ### typedef Vector9 
 
 ```C++
 using uipc::Vector9 =  Vector<Float, 9>;
+```
+
+
+
+
+<hr>
+
+
+
+### typedef Vector9i 
+
+```C++
+using uipc::Vector9i =  Vector<int32_t, 9>;
 ```
 
 

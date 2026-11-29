@@ -89,6 +89,7 @@ Here are the classes, structs, unions and interfaces with brief descriptions:
         * **class** [**InterAffineBodyExtraConstitution**](classuipc_1_1constitution_1_1InterAffineBodyExtraConstitution.md)     
         * **class** [**InterPrimitiveConstitution**](classuipc_1_1constitution_1_1InterPrimitiveConstitution.md)     
         * **class** [**KirchhoffRodBending**](classuipc_1_1constitution_1_1KirchhoffRodBending.md)     
+        * **class** [**LinearElasticShell**](classuipc_1_1constitution_1_1LinearElasticShell.md)     
         * **class** [**LinearMotor**](classuipc_1_1constitution_1_1LinearMotor.md)     
         * **class** [**NeoHookeanShell**](classuipc_1_1constitution_1_1NeoHookeanShell.md)     
         * **class** [**Particle**](classuipc_1_1constitution_1_1Particle.md)     
@@ -174,8 +175,12 @@ Here are the classes, structs, unions and interfaces with brief descriptions:
         * **class** [**AdjointMethodFeatureOverrider**](classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider.md)     
         * **class** [**EnableGradFeature**](classuipc_1_1diff__sim_1_1EnableGradFeature.md)     
         * **class** [**EnableGradFeatureOverrider**](classuipc_1_1diff__sim_1_1EnableGradFeatureOverrider.md)     
+        * **class** [**LearningRateFeature**](classuipc_1_1diff__sim_1_1LearningRateFeature.md)     
+        * **class** [**LearningRateFeatureOverrider**](classuipc_1_1diff__sim_1_1LearningRateFeatureOverrider.md)     
         * **class** [**ParameterCollection**](classuipc_1_1diff__sim_1_1ParameterCollection.md)     
         * **class** [**SparseCOOView**](classuipc_1_1diff__sim_1_1SparseCOOView.md)     
+        * **class** [**UpdateParameterFeature**](classuipc_1_1diff__sim_1_1UpdateParameterFeature.md)     
+        * **class** [**UpdateParameterFeatureOverrider**](classuipc_1_1diff__sim_1_1UpdateParameterFeatureOverrider.md)     
     * **namespace** [**geometry**](namespaceuipc_1_1geometry.md)     
         * **class** [**AbstractSimplicialComplex**](classuipc_1_1geometry_1_1AbstractSimplicialComplex.md) _Represents an abstract simplicial complex, containing vertices, edges, triangles, and tetrahedra._     
         * **class** [**Attribute**](classuipc_1_1geometry_1_1Attribute.md) _Template class to represent a geometries attribute of type T._     

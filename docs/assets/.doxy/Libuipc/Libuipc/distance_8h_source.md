@@ -14,6 +14,8 @@
 
 namespace uipc::geometry
 {
+Vector3 UIPC_GEOMETRY_API unit_halfplane_normal(const Vector3& normal);
+
 Float UIPC_GEOMETRY_API halfplane_vertex_signed_distance(const Vector3& P,
                                                          const Vector3& N,
                                                          const Vector3& V,

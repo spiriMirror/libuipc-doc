@@ -175,6 +175,8 @@
 ## u
 
 * **UIPC\_BUILTIN\_ATTRIBUTE** ([**uipc::builtin**](namespaceuipc_1_1builtin.md))
+* **UIPC\_BUILTIN\_BACKEND** ([**uipc::builtin**](namespaceuipc_1_1builtin.md))
+* **unit\_halfplane\_normal** ([**uipc::geometry**](namespaceuipc_1_1geometry.md))
 
 
 ## v

@@ -2,20 +2,23 @@
 
 # File backend\_name.h
 
-[**File List**](files.md) **>** [**builtin**](dir_e46c520626162f9e42d80fd08f196511.md) **>** [**details**](dir_4db2109fccbcdb4025718aaa828a1196.md) **>** [**backend\_name.h**](backend__name_8h.md)
+[**File List**](files.md) **>** [**builtin**](dir_e46c520626162f9e42d80fd08f196511.md) **>** [**backend\_name.h**](backend__name_8h.md)
 
 [Go to the documentation of this file](backend__name_8h.md)
 
 
 ```C++
-// Don't put #pragma once here, this file may be included multiple times.
+#pragma once
+#include <string_view>
 
-/*****************************************************************/ 
+#define UIPC_BUILTIN_BACKEND(name) constexpr std::string_view name = #name
 
-#ifdef UIPC_BUILTIN_BACKEND
-UIPC_BUILTIN_BACKEND(none);
-UIPC_BUILTIN_BACKEND(cuda);
-#endif
+namespace uipc::builtin
+{
+#include <uipc/builtin/details/backend_name.h>
+}  // namespace uipc::builtin
+
+#undef UIPC_BUILTIN_BACKEND
 ```
 
 

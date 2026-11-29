@@ -67,7 +67,7 @@ Inherits the following classes: std::enable_shared_from_this< Scene >
 |  Float | [**dt**](#function-dt) () const<br> |
 |  auto & | [**geometries**](#function-geometries-12) () noexcept const<br> |
 |  auto & | [**geometries**](#function-geometries-22) () noexcept<br> |
-|  void | [**init**](#function-init) ([**internal::World**](classuipc_1_1core_1_1internal_1_1World.md) & world) noexcept<br> |
+|  void | [**init**](#function-init) ([**internal::World**](classuipc_1_1core_1_1internal_1_1World.md) & world) <br> |
 |  bool | [**is\_pending**](#function-is_pending) () noexcept const<br> |
 |  bool | [**is\_started**](#function-is_started) () noexcept const<br> |
 |  auto & | [**objects**](#function-objects-12) () noexcept const<br> |
@@ -315,7 +315,7 @@ inline auto & uipc::core::internal::Scene::geometries () noexcept
 ```C++
 void uipc::core::internal::Scene::init (
     internal::World & world
-) noexcept
+) 
 ```
 
 

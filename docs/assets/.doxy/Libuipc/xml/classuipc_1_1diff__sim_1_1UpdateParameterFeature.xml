@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="classuipc_1_1diff__sim_1_1UpdateParameterFeature" kind="class" language="C++" prot="public" final="yes">
+    <compoundname>uipc::diff_sim::UpdateParameterFeature</compoundname>
+    <basecompoundref refid="classuipc_1_1core_1_1Feature" prot="public" virt="non-virtual">uipc::core::Feature</basecompoundref>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1af2bd80e538df3d8848c87510be4ded5d" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>std::string_view</type>
+        <definition>std::string_view uipc::diff_sim::UpdateParameterFeature::FeatureName</definition>
+        <argsstring></argsstring>
+        <name>FeatureName</name>
+        <qualifiedname>uipc::diff_sim::UpdateParameterFeature::FeatureName</qualifiedname>
+        <initializer>= &quot;diff_sim/update_parameter&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/update_parameter_feature.h" line="17" column="39" bodyfile="include/uipc/diff_sim/update_parameter_feature.h" bodystart="17" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1a53a65bde5820579dcb7873b82363b814" prot="private" static="no" mutable="no">
+        <type>S&lt; <ref refid="classuipc_1_1diff__sim_1_1UpdateParameterFeatureOverrider" kindref="compound">UpdateParameterFeatureOverrider</ref> &gt;</type>
+        <definition>S&lt;UpdateParameterFeatureOverrider&gt; uipc::diff_sim::UpdateParameterFeature::m_impl</definition>
+        <argsstring></argsstring>
+        <name>m_impl</name>
+        <qualifiedname>uipc::diff_sim::UpdateParameterFeature::m_impl</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/update_parameter_feature.h" line="26" column="7" bodyfile="include/uipc/diff_sim/update_parameter_feature.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1a5755e5fadcd91b17c570e20bce601d73" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>uipc::diff_sim::UpdateParameterFeature::UpdateParameterFeature</definition>
+        <argsstring>(S&lt; UpdateParameterFeatureOverrider &gt; overrider)</argsstring>
+        <name>UpdateParameterFeature</name>
+        <qualifiedname>uipc::diff_sim::UpdateParameterFeature::UpdateParameterFeature</qualifiedname>
+        <param>
+          <type>S&lt; <ref refid="classuipc_1_1diff__sim_1_1UpdateParameterFeatureOverrider" kindref="compound">UpdateParameterFeatureOverrider</ref> &gt;</type>
+          <declname>overrider</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/update_parameter_feature.h" line="19" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1a22c7ce582b9d978568b7455c48a3aea5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void uipc::diff_sim::UpdateParameterFeature::update</definition>
+        <argsstring>(backend::BufferView in_aim_P)</argsstring>
+        <name>update</name>
+        <qualifiedname>uipc::diff_sim::UpdateParameterFeature::update</qualifiedname>
+        <param>
+          <type><ref refid="classuipc_1_1backend_1_1BufferView" kindref="compound">backend::BufferView</ref></type>
+          <declname>in_aim_P</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Apply physical parameter values at frame zero. Invalid inputs must not be committed. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/update_parameter_feature.h" line="22" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1a7c1a7b5dbbdc806f0bcb02614a9f56cc" prot="private" static="no" const="yes" explicit="no" inline="no" final="yes" virt="virtual">
+        <type>std::string_view</type>
+        <definition>virtual std::string_view uipc::diff_sim::UpdateParameterFeature::get_name</definition>
+        <argsstring>() const final override</argsstring>
+        <name>get_name</name>
+        <qualifiedname>uipc::diff_sim::UpdateParameterFeature::get_name</qualifiedname>
+        <reimplements refid="classuipc_1_1core_1_1IFeature_1a26b576454fc69d237ca8fe89cbce541e">get_name</reimplements>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/update_parameter_feature.h" line="25" column="40"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>uipc::core::Feature</label>
+        <link refid="classuipc_1_1core_1_1Feature"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>uipc::core::IFeature</label>
+        <link refid="classuipc_1_1core_1_1IFeature"/>
+      </node>
+      <node id="1">
+        <label>uipc::diff_sim::UpdateParameterFeature</label>
+        <link refid="classuipc_1_1diff__sim_1_1UpdateParameterFeature"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>uipc::core::Feature</label>
+        <link refid="classuipc_1_1core_1_1Feature"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>uipc::core::IFeature</label>
+        <link refid="classuipc_1_1core_1_1IFeature"/>
+      </node>
+      <node id="1">
+        <label>uipc::diff_sim::UpdateParameterFeature</label>
+        <link refid="classuipc_1_1diff__sim_1_1UpdateParameterFeature"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="include/uipc/diff_sim/update_parameter_feature.h" line="14" column="1" bodyfile="include/uipc/diff_sim/update_parameter_feature.h" bodystart="15" bodyend="27"/>
+    <listofallmembers>
+      <member refid="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1af2bd80e538df3d8848c87510be4ded5d" prot="public" virt="non-virtual"><scope>uipc::diff_sim::UpdateParameterFeature</scope><name>FeatureName</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1a7c1a7b5dbbdc806f0bcb02614a9f56cc" prot="private" virt="virtual"><scope>uipc::diff_sim::UpdateParameterFeature</scope><name>get_name</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1a53a65bde5820579dcb7873b82363b814" prot="private" virt="non-virtual"><scope>uipc::diff_sim::UpdateParameterFeature</scope><name>m_impl</name></member>
+      <member refid="classuipc_1_1core_1_1IFeature_1acc3fc7569d0e68fa66ff1d77e9170775" prot="public" virt="non-virtual"><scope>uipc::diff_sim::UpdateParameterFeature</scope><name>name</name></member>
+      <member refid="classuipc_1_1core_1_1IFeature_1ab0df15502507d511d2182c9a3a6435ba" prot="public" virt="non-virtual"><scope>uipc::diff_sim::UpdateParameterFeature</scope><name>type_name</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1a22c7ce582b9d978568b7455c48a3aea5" prot="public" virt="non-virtual"><scope>uipc::diff_sim::UpdateParameterFeature</scope><name>update</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1a5755e5fadcd91b17c570e20bce601d73" prot="public" virt="non-virtual"><scope>uipc::diff_sim::UpdateParameterFeature</scope><name>UpdateParameterFeature</name></member>
+      <member refid="classuipc_1_1core_1_1IFeature_1a9e377e68ea6ab0fcfbc2a2e19c9060bd" prot="public" virt="virtual"><scope>uipc::diff_sim::UpdateParameterFeature</scope><name>~IFeature</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

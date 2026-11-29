@@ -35,17 +35,22 @@
   <compound refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature" kind="class"><name>uipc::diff_sim::AdjointMethodFeature</name>
     <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a8b05d40346b3dcc00cb7aa9b014e256d" kind="variable"><name>FeatureName</name></member>
     <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a83632e05c1ab8f5d6f98449c86017465" kind="variable"><name>m_impl</name></member>
-    <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1af28e5f5437ac986ea4b219ab02315091" kind="variable"><name>last_calling_frame</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1ad8e092a8d1f0217eec96e05fae709599" kind="variable"><name>m_selection_version</name></member>
     <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a6ed0208c1b635d39371731f0c0263bfd" kind="function"><name>AdjointMethodFeature</name></member>
     <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a109584048eb2049fb739c5fea6eb9d78" kind="function"><name>select_dofs</name></member>
     <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a2d03637c3054e3ff38c3e3111cd8481f" kind="function"><name>receive_dofs</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a48ae15085fba8264fe2b6db2bad2755b" kind="function"><name>trajectory_version</name></member>
     <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1acaf102d70109b4b2e59e84455f428f64" kind="function"><name>compute_dLdP</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a01e09e153e344d0b13d3aeee9e858463" kind="function"><name>compute_dLdP</name></member>
     <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1ab9721f36f966e5768e862afaa71ccb97" kind="function"><name>get_name</name></member>
   </compound>
   <compound refid="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider" kind="class"><name>uipc::diff_sim::AdjointMethodFeatureOverrider</name>
+    <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1a8bf7cfbdbf27fa53ee988c11b32a1306" kind="function"><name>~AdjointMethodFeatureOverrider</name></member>
     <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1a442835f4d4d43a820f92414b1391e802" kind="function"><name>do_select_dofs</name></member>
     <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1ad1fc43296379bba0752c49811e8df174" kind="function"><name>do_receive_dofs</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1a2e6f693e63193dee899df53fd510e00f" kind="function"><name>do_trajectory_version</name></member>
     <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1aea85fc6bced36be69b8f4a67f9165d06" kind="function"><name>do_compute_dLdP</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider_1a46c4a63ad83d6386daaa680cbd0916f5" kind="function"><name>do_compute_dLdP</name></member>
   </compound>
   <compound refid="structnlohmann_1_1adl__serializer_3_01Eigen_1_1Matrix_3_01Scalar_00_01Rows_00_01Cols_00_01Optionf9088c91cb1e6f49f31ad967e9c7aa67" kind="struct"><name>nlohmann::adl_serializer&lt; Eigen::Matrix&lt; Scalar, Rows, Cols, Options, MaxRows, MaxCols &gt; &gt;</name>
     <member refid="structnlohmann_1_1adl__serializer_3_01Eigen_1_1Matrix_3_01Scalar_00_01Rows_00_01Cols_00_01Optionf9088c91cb1e6f49f31ad967e9c7aa67_1a7122ebfb496f42fa7b86f68a7294fbed" kind="function"><name>to_json</name></member>
@@ -705,7 +710,7 @@
     <member refid="classuipc_1_1constitution_1_1ElasticModuli_1a99675853fe40945f0526438957fe418e" kind="variable"><name>m_lambda</name></member>
     <member refid="classuipc_1_1constitution_1_1ElasticModuli_1ae8388fe538283e4bed54ad48779c218b" kind="variable"><name>m_mu</name></member>
     <member refid="classuipc_1_1constitution_1_1ElasticModuli_1ac0074a02e08be6d149d0a319f89470bb" kind="function"><name>lame</name></member>
-    <member refid="classuipc_1_1constitution_1_1ElasticModuli_1a96615aa1fbb0f44d4e5d52ea0b6b6db3" kind="function"><name>youngs_shear</name></member>
+    <member refid="classuipc_1_1constitution_1_1ElasticModuli_1a444e45e84ffa67a1959e21a028522050" kind="function"><name>youngs_shear</name></member>
     <member refid="classuipc_1_1constitution_1_1ElasticModuli_1a354460b499eba88dd59b6c2dde54065b" kind="function"><name>youngs_poisson</name></member>
     <member refid="classuipc_1_1constitution_1_1ElasticModuli_1a4e8436bb9602645bfe4d661d2ef1332d" kind="function"><name>lambda</name></member>
     <member refid="classuipc_1_1constitution_1_1ElasticModuli_1a3a1fb5a07c1859ce520dbc21048d8a0e" kind="function"><name>mu</name></member>
@@ -716,7 +721,7 @@
     <member refid="classuipc_1_1constitution_1_1ElasticModuli2D_1a6f5d975056209c63840a28ce36a26997" kind="variable"><name>m_lambda</name></member>
     <member refid="classuipc_1_1constitution_1_1ElasticModuli2D_1a73e113b55621368bb53118a536b3cede" kind="variable"><name>m_mu</name></member>
     <member refid="classuipc_1_1constitution_1_1ElasticModuli2D_1ac1d635220f68faa01a5b8a314832d4e8" kind="function"><name>lame</name></member>
-    <member refid="classuipc_1_1constitution_1_1ElasticModuli2D_1aee98e20b026a7fab1b9a69f6d2587916" kind="function"><name>youngs_shear</name></member>
+    <member refid="classuipc_1_1constitution_1_1ElasticModuli2D_1aa30510a6e5d56aab0dd167eabaadb32f" kind="function"><name>youngs_shear</name></member>
     <member refid="classuipc_1_1constitution_1_1ElasticModuli2D_1ab32753f0fef3fa3718f1bfcd44b9d335" kind="function"><name>youngs_poisson</name></member>
     <member refid="classuipc_1_1constitution_1_1ElasticModuli2D_1ad8a9419c0d4f25d332043baf452c7059" kind="function"><name>lambda</name></member>
     <member refid="classuipc_1_1constitution_1_1ElasticModuli2D_1aadc02c2eb62bdfb9e100462750806299" kind="function"><name>mu</name></member>
@@ -741,6 +746,7 @@
     <member refid="classuipc_1_1diff__sim_1_1EnableGradFeature_1a8a1c20b72f45b70a7953628b8ff946e4" kind="function"><name>get_name</name></member>
   </compound>
   <compound refid="classuipc_1_1diff__sim_1_1EnableGradFeatureOverrider" kind="class"><name>uipc::diff_sim::EnableGradFeatureOverrider</name>
+    <member refid="classuipc_1_1diff__sim_1_1EnableGradFeatureOverrider_1a905ac8328be19b416837b0020cadf118" kind="function"><name>~EnableGradFeatureOverrider</name></member>
     <member refid="classuipc_1_1diff__sim_1_1EnableGradFeatureOverrider_1a6710774e8a87cd20626a922e9848ede5" kind="function"><name>do_no_grad</name></member>
     <member refid="classuipc_1_1diff__sim_1_1EnableGradFeatureOverrider_1ab94479e0cc8b19b8bab3cb38329623e6" kind="function"><name>do_with_grad</name></member>
     <member refid="classuipc_1_1diff__sim_1_1EnableGradFeatureOverrider_1ae145ffeee09c749dc2730596009e9274" kind="function"><name>get_is_grad_enabled</name></member>
@@ -1445,6 +1451,21 @@
     <member refid="classuipc_1_1constitution_1_1KirchhoffRodBending_1a611746cc4f0a9e5a04e1b475c6b8d3b2" kind="function"><name>default_config</name></member>
     <member refid="classuipc_1_1constitution_1_1KirchhoffRodBending_1ac3e0416435ab0f1239a04362ed8b0a4a" kind="function"><name>get_uid</name></member>
   </compound>
+  <compound refid="classuipc_1_1diff__sim_1_1LearningRateFeature" kind="class"><name>uipc::diff_sim::LearningRateFeature</name>
+    <member refid="classuipc_1_1diff__sim_1_1LearningRateFeature_1afa816c61fbb2be8fe4208aeb2f0bfd5f" kind="variable"><name>FeatureName</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1LearningRateFeature_1a0e76f4909b133f3b08d94684b843c43b" kind="variable"><name>m_impl</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1LearningRateFeature_1a825fec3be7543779a9a23958b1ba8662" kind="function"><name>LearningRateFeature</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1LearningRateFeature_1a96aa96db44fd4f09b0124417e54eefd3" kind="function"><name>learning_rate</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1LearningRateFeature_1a5f448666540b4e4c8c9a8d89e8745e19" kind="function"><name>get_name</name></member>
+  </compound>
+  <compound refid="classuipc_1_1diff__sim_1_1LearningRateFeatureOverrider" kind="class"><name>uipc::diff_sim::LearningRateFeatureOverrider</name>
+    <member refid="classuipc_1_1diff__sim_1_1LearningRateFeatureOverrider_1ab361de2865efd4f19afd6f90f510e2ae" kind="function"><name>~LearningRateFeatureOverrider</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1LearningRateFeatureOverrider_1a096860ac2c9f650bba6a1ff7bf2e55d8" kind="function"><name>get_learning_rate</name></member>
+  </compound>
+  <compound refid="classuipc_1_1constitution_1_1LinearElasticShell" kind="class"><name>uipc::constitution::LinearElasticShell</name>
+    <member refid="classuipc_1_1constitution_1_1LinearElasticShell_1abe59f4424740f71a6e2f39d60ef726c8" kind="function"><name>LinearElasticShell</name></member>
+    <member refid="classuipc_1_1constitution_1_1LinearElasticShell_1acdfc5e2b061cfbc7ffad778d007299a0" kind="function"><name>get_uid</name></member>
+  </compound>
   <compound refid="classuipc_1_1constitution_1_1LinearMotor" kind="class"><name>uipc::constitution::LinearMotor</name>
     <member refid="classuipc_1_1constitution_1_1LinearMotor_1aa7d2a1c9e1a4a2586f8e0415ea3834eb" kind="typedef"><name>Base</name></member>
     <member refid="classuipc_1_1constitution_1_1LinearMotor_1a058dbb4d4889118238f5b49d8939a9be" kind="variable"><name>m_config</name></member>
@@ -1640,7 +1661,7 @@
     <member refid="classuipc_1_1diff__sim_1_1ParameterCollection_1aeb812bb976088290203943abdb925f87" kind="friend"><name>uipc::core::DiffSim</name></member>
     <member refid="classuipc_1_1diff__sim_1_1ParameterCollection_1a8ad32762c04d9581aaf0155135d2a3e8" kind="friend"><name>uipc::backend::DiffSimVisitor</name></member>
     <member refid="classuipc_1_1diff__sim_1_1ParameterCollection_1a772117ddef6ed44dd5b2bd124094dbed" kind="friend"><name>view</name></member>
-    <member refid="classuipc_1_1diff__sim_1_1ParameterCollection_1aab39ffceb43df2bf25b787a14e1ad265" kind="friend"><name>as_eigen</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1ParameterCollection_1a12bff291f7322ef187ee6db41dac619b" kind="friend"><name>as_eigen</name></member>
     <member refid="classuipc_1_1diff__sim_1_1ParameterCollection_1ab54134b82671587f17943e45e01ca385" kind="variable"><name>m_impl</name></member>
     <member refid="classuipc_1_1diff__sim_1_1ParameterCollection_1ad3ecf9661156861c953fc537d4a389d5" kind="function"><name>resize</name></member>
     <member refid="classuipc_1_1diff__sim_1_1ParameterCollection_1aae065d7f9a059b68e133e5455fa2063a" kind="function"><name>broadcast</name></member>
@@ -1653,8 +1674,6 @@
     <member refid="classuipc_1_1diff__sim_1_1ParameterCollection_1a427b7490e3a14b2f874ad9e53a47a143" kind="function"><name>operator=</name></member>
     <member refid="classuipc_1_1diff__sim_1_1ParameterCollection_1a129bc7c2246047fb7b9bb1a00704368d" kind="function"><name>connect</name></member>
     <member refid="classuipc_1_1diff__sim_1_1ParameterCollection_1a943ae1787c8627144b9dbeb3e61206d0" kind="function"><name>build</name></member>
-    <member refid="classuipc_1_1diff__sim_1_1ParameterCollection_1a4c5218052d9f571d6c826a533e23ce68" kind="function"><name>need_backend_broadcast</name></member>
-    <member refid="classuipc_1_1diff__sim_1_1ParameterCollection_1ad1d07c9fc21fe950eddd888710393275" kind="function"><name>need_backend_broadcast</name></member>
   </compound>
   <compound refid="classuipc_1_1constitution_1_1Particle" kind="class"><name>uipc::constitution::Particle</name>
     <member refid="classuipc_1_1constitution_1_1Particle_1a7d6ec4a510bf640956beecef9b4d361e" kind="typedef"><name>Base</name></member>
@@ -1760,7 +1779,7 @@
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a3647d9416011440f37728b5003181722" kind="variable"><name>m_world</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1ab15021ab0833c5b9a33ac8b668866391" kind="function"><name>Scene</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1aa5421525e1c6c7b8cc86a357ee9dddcb" kind="function"><name>~Scene</name></member>
-    <member refid="classuipc_1_1core_1_1internal_1_1Scene_1adc31e8b626db5a8fc29e271658bfddac" kind="function"><name>init</name></member>
+    <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a5f7c9ec240fef67b41113bd64cba7f8a" kind="function"><name>init</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a17785728c4e969c87b118e836d731f21" kind="function"><name>begin_pending</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1ab436fa7f07dfd7030d6112d78d75ca59" kind="function"><name>solve_pending</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a10f162c5e598ce2dbacd14540a21ed99" kind="function"><name>update_from</name></member>
@@ -2344,6 +2363,17 @@
     <member refid="classuipc_1_1core_1_1Animation_1_1UpdateInfo_1ad07cd2d57941bcefd79b8916d7d1a706" kind="function"><name>hint</name></member>
     <member refid="classuipc_1_1core_1_1Animation_1_1UpdateInfo_1a320fc7c209c863867ce34415835c221a" kind="function"><name>UpdateInfo</name></member>
   </compound>
+  <compound refid="classuipc_1_1diff__sim_1_1UpdateParameterFeature" kind="class"><name>uipc::diff_sim::UpdateParameterFeature</name>
+    <member refid="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1af2bd80e538df3d8848c87510be4ded5d" kind="variable"><name>FeatureName</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1a53a65bde5820579dcb7873b82363b814" kind="variable"><name>m_impl</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1a5755e5fadcd91b17c570e20bce601d73" kind="function"><name>UpdateParameterFeature</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1a22c7ce582b9d978568b7455c48a3aea5" kind="function"><name>update</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1UpdateParameterFeature_1a7c1a7b5dbbdc806f0bcb02614a9f56cc" kind="function"><name>get_name</name></member>
+  </compound>
+  <compound refid="classuipc_1_1diff__sim_1_1UpdateParameterFeatureOverrider" kind="class"><name>uipc::diff_sim::UpdateParameterFeatureOverrider</name>
+    <member refid="classuipc_1_1diff__sim_1_1UpdateParameterFeatureOverrider_1a9e9a99054f5af7e1fd9c10c57ac989ae" kind="function"><name>~UpdateParameterFeatureOverrider</name></member>
+    <member refid="classuipc_1_1diff__sim_1_1UpdateParameterFeatureOverrider_1ab2317bcd699484b0d57baf384390b308" kind="function"><name>do_update</name></member>
+  </compound>
   <compound refid="classuipc_1_1io_1_1UrdfController" kind="class"><name>uipc::io::UrdfController</name>
     <member refid="classuipc_1_1io_1_1UrdfController_1a920adf4e7c96c998c064231ab7fe73da" kind="friend"><name>UrdfIO</name></member>
     <member refid="classuipc_1_1io_1_1UrdfController_1aec0ec55f7e45e4ad9a06c5949ab5fd74" kind="variable"><name>m_impl</name></member>
@@ -2377,6 +2407,7 @@
     <member refid="classuipc_1_1core_1_1internal_1_1World_1a98b589cd144560ad75f711ca1f2a422f" kind="variable"><name>m_valid</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1World_1aeecd977e36d32d655735ec4e27479d63" kind="function"><name>World</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1World_1a354ca3d948b55bff366efd335d920ca3" kind="function"><name>init</name></member>
+    <member refid="classuipc_1_1core_1_1internal_1_1World_1a83a120e5f7aba4f18fa2519765845d1c" kind="function"><name>has_scene</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1World_1a0ddd6d004c9b934fa66a9ab74a05a6f5" kind="function"><name>advance</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1World_1a4a8cf4d4198f1568ed977e144ad485cc" kind="function"><name>sync</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1World_1aba56e18cf4c2056a8526f868f2c6b7bf" kind="function"><name>retrieve</name></member>
@@ -2400,6 +2431,7 @@
     <member refid="classuipc_1_1core_1_1World_1af5c5181cb5e81132b66a92206472cbad" kind="function"><name>operator=</name></member>
     <member refid="classuipc_1_1core_1_1World_1af4ba79248beb8589eac3902b7baf8771" kind="function"><name>operator=</name></member>
     <member refid="classuipc_1_1core_1_1World_1a2991e6d09a0c1a1cc9ecbcb69fbfce7c" kind="function"><name>init</name></member>
+    <member refid="classuipc_1_1core_1_1World_1aa9fb76c611bcdb1388276c52540743f9" kind="function"><name>has_scene</name></member>
     <member refid="classuipc_1_1core_1_1World_1ab7247ee6843e1e698872e5942be8e51a" kind="function"><name>advance</name></member>
     <member refid="classuipc_1_1core_1_1World_1ae0a4874d5d27e40cca4a738708cf819d" kind="function"><name>sync</name></member>
     <member refid="classuipc_1_1core_1_1World_1a279e82b7999d0f14e16f57a41691a1f4" kind="function"><name>retrieve</name></member>
@@ -2451,18 +2483,27 @@
     <member refid="common_2type__define_8h_1a398b0d8e7eaabef8df2b6d2f9ea52e77" kind="typedef"><name>Vector2</name></member>
     <member refid="common_2type__define_8h_1a0423c601fb052ad2f051051a2666877f" kind="typedef"><name>Vector3</name></member>
     <member refid="common_2type__define_8h_1a67db01947c8b3776a18ff9f377d44296" kind="typedef"><name>Vector4</name></member>
-    <member refid="common_2type__define_8h_1a5df4266c8ab4a6a58b2d5a4cfd7ae680" kind="typedef"><name>Vector2i</name></member>
-    <member refid="common_2type__define_8h_1a8ef510fbfdc4e095ab8b7dcd9890cca7" kind="typedef"><name>Vector3i</name></member>
-    <member refid="common_2type__define_8h_1aceff4b63bee9f811dec3879377dc4f02" kind="typedef"><name>Vector4i</name></member>
+    <member refid="common_2type__define_8h_1a87c3fa938334d98cde053db47562642e" kind="typedef"><name>Vector2i</name></member>
+    <member refid="common_2type__define_8h_1a78875c0b43999b3efece33ef37d85e0c" kind="typedef"><name>Vector3i</name></member>
+    <member refid="common_2type__define_8h_1a05a1dc23119c09c7222ad1db9c8fc5dd" kind="typedef"><name>Vector4i</name></member>
     <member refid="common_2type__define_8h_1a71ea146401ffad530e9816f283d5528f" kind="typedef"><name>Vector6</name></member>
     <member refid="common_2type__define_8h_1a315fcc246bc645bb98a0fdd85630ee9c" kind="typedef"><name>Vector9</name></member>
     <member refid="common_2type__define_8h_1ad6eb9ab2aa2a9405bddc066eae97f787" kind="typedef"><name>Vector12</name></member>
+    <member refid="common_2type__define_8h_1ac353452f39719c56cf855abd0b5f7c98" kind="typedef"><name>Vector6i</name></member>
+    <member refid="common_2type__define_8h_1a23d5c0fe6b1cfca091329733f37c3e72" kind="typedef"><name>Vector9i</name></member>
+    <member refid="common_2type__define_8h_1a06ba955d6b59dc5df997ec8b027abce8" kind="typedef"><name>Vector12i</name></member>
     <member refid="common_2type__define_8h_1a19d018766f47b42dffe698cfb0fb2f35" kind="typedef"><name>Matrix2x2</name></member>
     <member refid="common_2type__define_8h_1ad28c02f87918584a6844885a56ee3118" kind="typedef"><name>Matrix3x3</name></member>
     <member refid="common_2type__define_8h_1ae74d4481b54213b4507bb379c80d1d9f" kind="typedef"><name>Matrix4x4</name></member>
+    <member refid="common_2type__define_8h_1aafbffaae22ef961b2643a691250a63b5" kind="typedef"><name>Matrix2x2i</name></member>
+    <member refid="common_2type__define_8h_1aef651e4f0616f85e48a4f02fee5ba369" kind="typedef"><name>Matrix3x3i</name></member>
+    <member refid="common_2type__define_8h_1adf6b3e80505f7e4f546289fd51a4cd86" kind="typedef"><name>Matrix4x4i</name></member>
     <member refid="common_2type__define_8h_1a4c36d6d66a5985281264d200e0bc0a47" kind="typedef"><name>Matrix6x6</name></member>
     <member refid="common_2type__define_8h_1a8c8a6cb409de87c5a855e5bde9df979b" kind="typedef"><name>Matrix9x9</name></member>
     <member refid="common_2type__define_8h_1a71ff20abb2f39501461b4a47cd43f410" kind="typedef"><name>Matrix12x12</name></member>
+    <member refid="common_2type__define_8h_1ac5e4a2bff5b214aa2de0a4ee2794c989" kind="typedef"><name>Matrix6x6i</name></member>
+    <member refid="common_2type__define_8h_1a1d7f62eb0ed761e3f3c1648bccba4a78" kind="typedef"><name>Matrix9x9i</name></member>
+    <member refid="common_2type__define_8h_1a565d50d383005d4303b5cd1b1af849c7" kind="typedef"><name>Matrix12x12i</name></member>
     <member refid="common_2type__define_8h_1a32b89302db77feb0541487c15f9e9188" kind="typedef"><name>Transform</name></member>
     <member refid="common_2type__define_8h_1aa1e1cf6d1e47a1359a189077d1773747" kind="typedef"><name>Translation</name></member>
     <member refid="common_2type__define_8h_1a73ab300c3dc012e02f292d3ed3dd238b" kind="typedef"><name>AngleAxis</name></member>
@@ -2587,6 +2628,8 @@
     <member refid="attribute__name_8h_1a172f989742aa6436747b67b942545c65" kind="function"><name>UIPC_BUILTIN_ATTRIBUTE</name></member>
     <member refid="attribute__name_8h_1a7527032d1de01ad8a2b1630c6109f409" kind="function"><name>UIPC_BUILTIN_ATTRIBUTE</name></member>
     <member refid="attribute__name_8h_1ab4599c3f4feff410c58db3d7395442c6" kind="function"><name>UIPC_BUILTIN_ATTRIBUTE</name></member>
+    <member refid="backend__name_8h_1a8859fbcdcd0108a17a0d4ecea91ae950" kind="function"><name>UIPC_BUILTIN_BACKEND</name></member>
+    <member refid="backend__name_8h_1af3636aac91aa8ce82770a230f53af346" kind="function"><name>UIPC_BUILTIN_BACKEND</name></member>
   </compound>
   <compound refid="namespaceuipc_1_1builtin_1_1details" kind="namespace"><name>uipc::builtin::details</name>
   </compound>
@@ -2663,6 +2706,7 @@
     <member refid="compute__mesh__volume_8h_1a68556e8706671a0e39893c116d9c806d" kind="function"><name>compute_mesh_volume</name></member>
     <member refid="compute__vertex__volume_8h_1a6013e421d0113faf1e74929dc3d5fa97" kind="function"><name>compute_vertex_volume</name></member>
     <member refid="geometry_2utils_2constitution__type_8h_1a34cc681facdb55c913852f6c2b86710f" kind="function"><name>constitution_type</name></member>
+    <member refid="distance_8h_1a88d9456f2e11d49601c306aee4846111" kind="function"><name>unit_halfplane_normal</name></member>
     <member refid="distance_8h_1a6c59867fbc48ff60c99606079600ef4f" kind="function"><name>halfplane_vertex_signed_distance</name></member>
     <member refid="distance_8h_1ad0580b21fe57355ce749ba41c58b97a0" kind="function"><name>point_point_squared_distance</name></member>
     <member refid="distance_8h_1a6f6fdff814c7ecd9decbe5a825370206" kind="function"><name>point_edge_squared_distance</name></member>
@@ -2794,6 +2838,9 @@
   <compound refid="details_2attribute__name_8h" kind="file"><name>attribute_name.h</name>
   </compound>
   <compound refid="backend__name_8h" kind="file"><name>backend_name.h</name>
+    <member refid="backend__name_8h_1a0ef23d00a5e44cc2a301783e0f9fe45d" kind="define"><name>UIPC_BUILTIN_BACKEND</name></member>
+  </compound>
+  <compound refid="details_2backend__name_8h" kind="file"><name>backend_name.h</name>
   </compound>
   <compound refid="factory__keyword_8h" kind="file"><name>factory_keyword.h</name>
   </compound>
@@ -2975,6 +3022,8 @@
   </compound>
   <compound refid="kirchhoff__rod__bending_8h" kind="file"><name>kirchhoff_rod_bending.h</name>
   </compound>
+  <compound refid="linear__elastic__shell_8h" kind="file"><name>linear_elastic_shell.h</name>
+  </compound>
   <compound refid="neo__hookean__shell_8h" kind="file"><name>neo_hookean_shell.h</name>
   </compound>
   <compound refid="particle_8h" kind="file"><name>particle.h</name>
@@ -3071,9 +3120,13 @@
   </compound>
   <compound refid="enable__grad__feature_8h" kind="file"><name>enable_grad_feature.h</name>
   </compound>
+  <compound refid="learning__rate__feature_8h" kind="file"><name>learning_rate_feature.h</name>
+  </compound>
   <compound refid="parameter__collection_8h" kind="file"><name>parameter_collection.h</name>
   </compound>
   <compound refid="sparse__coo__view_8h" kind="file"><name>sparse_coo_view.h</name>
+  </compound>
+  <compound refid="update__parameter__feature_8h" kind="file"><name>update_parameter_feature.h</name>
   </compound>
   <compound refid="geometry_8h" kind="file"><name>geometry.h</name>
   </compound>

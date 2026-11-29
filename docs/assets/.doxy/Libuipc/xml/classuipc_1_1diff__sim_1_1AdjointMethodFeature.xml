@@ -17,7 +17,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="21" column="39" bodyfile="include/uipc/diff_sim/adjoint_method_feature.h" bodystart="21" bodyend="-1"/>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="28" column="39" bodyfile="include/uipc/diff_sim/adjoint_method_feature.h" bodystart="28" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="private-attrib">
@@ -33,14 +33,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="53" column="7" bodyfile="include/uipc/diff_sim/adjoint_method_feature.h" bodystart="53" bodyend="-1"/>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="66" column="7" bodyfile="include/uipc/diff_sim/adjoint_method_feature.h" bodystart="66" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="variable" id="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1af28e5f5437ac986ea4b219ab02315091" prot="private" static="no" mutable="no">
-        <type>SizeT</type>
-        <definition>SizeT uipc::diff_sim::AdjointMethodFeature::last_calling_frame</definition>
+      <memberdef kind="variable" id="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1ad8e092a8d1f0217eec96e05fae709599" prot="private" static="no" mutable="no">
+        <type>U64</type>
+        <definition>U64 uipc::diff_sim::AdjointMethodFeature::m_selection_version</definition>
         <argsstring></argsstring>
-        <name>last_calling_frame</name>
-        <qualifiedname>uipc::diff_sim::AdjointMethodFeature::last_calling_frame</qualifiedname>
+        <name>m_selection_version</name>
+        <qualifiedname>uipc::diff_sim::AdjointMethodFeature::m_selection_version</qualifiedname>
         <initializer>= 0</initializer>
         <briefdescription>
         </briefdescription>
@@ -48,7 +48,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="54" column="38" bodyfile="include/uipc/diff_sim/adjoint_method_feature.h" bodystart="54" bodyend="-1"/>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="67" column="38" bodyfile="include/uipc/diff_sim/adjoint_method_feature.h" bodystart="67" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -68,7 +68,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="23" column="5"/>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="30" column="5"/>
       </memberdef>
       <memberdef kind="function" id="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a109584048eb2049fb739c5fea6eb9d78" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -102,7 +102,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="32" column="10"/>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="39" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a2d03637c3054e3ff38c3e3111cd8481f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -132,7 +132,22 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="41" column="10"/>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="48" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a48ae15085fba8264fe2b6db2bad2755b" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>U64</type>
+        <definition>U64 uipc::diff_sim::AdjointMethodFeature::trajectory_version</definition>
+        <argsstring>() const</argsstring>
+        <name>trajectory_version</name>
+        <qualifiedname>uipc::diff_sim::AdjointMethodFeature::trajectory_version</qualifiedname>
+        <briefdescription>
+<para>Changes when recorded equations, parameters or selected outputs change. Repeated backward calls on the same trajectory keep the version. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="53" column="9"/>
       </memberdef>
       <memberdef kind="function" id="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1acaf102d70109b4b2e59e84455f428f64" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -173,7 +188,33 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="49" column="10"/>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="61" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a01e09e153e344d0b13d3aeee9e858463" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void uipc::diff_sim::AdjointMethodFeature::compute_dLdP</definition>
+        <argsstring>(backend::BufferView out_dLdP, backend::BufferView in_dLdX, bool static_case)</argsstring>
+        <name>compute_dLdP</name>
+        <qualifiedname>uipc::diff_sim::AdjointMethodFeature::compute_dLdP</qualifiedname>
+        <param>
+          <type><ref refid="classuipc_1_1backend_1_1BufferView" kindref="compound">backend::BufferView</ref></type>
+          <declname>out_dLdP</declname>
+        </param>
+        <param>
+          <type><ref refid="classuipc_1_1backend_1_1BufferView" kindref="compound">backend::BufferView</ref></type>
+          <declname>in_dLdX</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>static_case</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="62" column="10"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="private-func">
@@ -190,7 +231,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="52" column="38"/>
+        <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="65" column="38"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -233,17 +274,19 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="16" column="1" bodyfile="include/uipc/diff_sim/adjoint_method_feature.h" bodystart="17" bodyend="55"/>
+    <location file="include/uipc/diff_sim/adjoint_method_feature.h" line="23" column="1" bodyfile="include/uipc/diff_sim/adjoint_method_feature.h" bodystart="24" bodyend="68"/>
     <listofallmembers>
       <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a6ed0208c1b635d39371731f0c0263bfd" prot="public" virt="non-virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>AdjointMethodFeature</name></member>
       <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1acaf102d70109b4b2e59e84455f428f64" prot="public" virt="non-virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>compute_dLdP</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a01e09e153e344d0b13d3aeee9e858463" prot="public" virt="non-virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>compute_dLdP</name></member>
       <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a8b05d40346b3dcc00cb7aa9b014e256d" prot="public" virt="non-virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>FeatureName</name></member>
       <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1ab9721f36f966e5768e862afaa71ccb97" prot="private" virt="virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>get_name</name></member>
-      <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1af28e5f5437ac986ea4b219ab02315091" prot="private" virt="non-virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>last_calling_frame</name></member>
       <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a83632e05c1ab8f5d6f98449c86017465" prot="private" virt="non-virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>m_impl</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1ad8e092a8d1f0217eec96e05fae709599" prot="private" virt="non-virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>m_selection_version</name></member>
       <member refid="classuipc_1_1core_1_1IFeature_1acc3fc7569d0e68fa66ff1d77e9170775" prot="public" virt="non-virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>name</name></member>
       <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a2d03637c3054e3ff38c3e3111cd8481f" prot="public" virt="non-virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>receive_dofs</name></member>
       <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a109584048eb2049fb739c5fea6eb9d78" prot="public" virt="non-virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>select_dofs</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1AdjointMethodFeature_1a48ae15085fba8264fe2b6db2bad2755b" prot="public" virt="non-virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>trajectory_version</name></member>
       <member refid="classuipc_1_1core_1_1IFeature_1ab0df15502507d511d2182c9a3a6435ba" prot="public" virt="non-virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>type_name</name></member>
       <member refid="classuipc_1_1core_1_1IFeature_1a9e377e68ea6ab0fcfbc2a2e19c9060bd" prot="public" virt="virtual"><scope>uipc::diff_sim::AdjointMethodFeature</scope><name>~IFeature</name></member>
     </listofallmembers>

@@ -49,7 +49,8 @@ This inheritance list is sorted roughly, but not completely, alphabetically:
         * **class** [**uipc::constitution::ARAP**](classuipc_1_1constitution_1_1ARAP.md) 
         * **class** [**uipc::constitution::Empty**](classuipc_1_1constitution_1_1Empty.md) 
         * **class** [**uipc::constitution::HookeanSpring**](classuipc_1_1constitution_1_1HookeanSpring.md) 
-        * **class** [**uipc::constitution::NeoHookeanShell**](classuipc_1_1constitution_1_1NeoHookeanShell.md) 
+        * **class** [**uipc::constitution::NeoHookeanShell**](classuipc_1_1constitution_1_1NeoHookeanShell.md)     
+            * **class** [**uipc::constitution::LinearElasticShell**](classuipc_1_1constitution_1_1LinearElasticShell.md) 
         * **class** [**uipc::constitution::Particle**](classuipc_1_1constitution_1_1Particle.md) 
         * **class** [**uipc::constitution::StableNeoHookean**](classuipc_1_1constitution_1_1StableNeoHookean.md) 
         * **class** [**uipc::constitution::StrainLimitingBaraffWitkinShell**](classuipc_1_1constitution_1_1StrainLimitingBaraffWitkinShell.md) 
@@ -81,6 +82,8 @@ This inheritance list is sorted roughly, but not completely, alphabetically:
         * **class** [**uipc::core::FiniteElementStateAccessorFeature**](classuipc_1_1core_1_1FiniteElementStateAccessorFeature.md) [_**Feature**_](classuipc_1_1core_1_1Feature.md) _to access finite element state data._
         * **class** [**uipc::diff\_sim::AdjointMethodFeature**](classuipc_1_1diff__sim_1_1AdjointMethodFeature.md) 
         * **class** [**uipc::diff\_sim::EnableGradFeature**](classuipc_1_1diff__sim_1_1EnableGradFeature.md) 
+        * **class** [**uipc::diff\_sim::LearningRateFeature**](classuipc_1_1diff__sim_1_1LearningRateFeature.md) 
+        * **class** [**uipc::diff\_sim::UpdateParameterFeature**](classuipc_1_1diff__sim_1_1UpdateParameterFeature.md) 
 * **class** [**uipc::core::AffineBodyStateAccessorFeatureOverrider**](classuipc_1_1core_1_1AffineBodyStateAccessorFeatureOverrider.md) 
 * **class** [**uipc::core::Animation**](classuipc_1_1core_1_1Animation.md) 
 * **class** [**uipc::core::Animation::UpdateHint**](classuipc_1_1core_1_1Animation_1_1UpdateHint.md) 
@@ -136,8 +139,10 @@ This inheritance list is sorted roughly, but not completely, alphabetically:
 * **class** [**uipc::details::ScopedTimer**](classuipc_1_1details_1_1ScopedTimer.md) 
 * **class** [**uipc::diff\_sim::AdjointMethodFeatureOverrider**](classuipc_1_1diff__sim_1_1AdjointMethodFeatureOverrider.md) 
 * **class** [**uipc::diff\_sim::EnableGradFeatureOverrider**](classuipc_1_1diff__sim_1_1EnableGradFeatureOverrider.md) 
+* **class** [**uipc::diff\_sim::LearningRateFeatureOverrider**](classuipc_1_1diff__sim_1_1LearningRateFeatureOverrider.md) 
 * **class** [**uipc::diff\_sim::ParameterCollection**](classuipc_1_1diff__sim_1_1ParameterCollection.md) 
 * **class** [**uipc::diff\_sim::SparseCOOView**](classuipc_1_1diff__sim_1_1SparseCOOView.md) 
+* **class** [**uipc::diff\_sim::UpdateParameterFeatureOverrider**](classuipc_1_1diff__sim_1_1UpdateParameterFeatureOverrider.md) 
 * **class** [**uipc::geometry::IGeometry**](classuipc_1_1geometry_1_1IGeometry.md) _An abstract class for geometries._     
     * **class** [**uipc::geometry::Geometry**](classuipc_1_1geometry_1_1Geometry.md) _A base geometries class that contains the instance attributes and the meta attributes._     
         * **class** [**uipc::geometry::AbstractSimplicialComplex**](classuipc_1_1geometry_1_1AbstractSimplicialComplex.md) _Represents an abstract simplicial complex, containing vertices, edges, triangles, and tetrahedra._ 

@@ -54,6 +54,7 @@
 | virtual void | [**do\_no\_grad**](#function-do_no_grad) () = 0<br> |
 | virtual void | [**do\_with\_grad**](#function-do_with_grad) () = 0<br> |
 | virtual bool | [**get\_is\_grad\_enabled**](#function-get_is_grad_enabled) () const = 0<br> |
+| virtual  | [**~EnableGradFeatureOverrider**](#function-enablegradfeatureoverrider) () = default<br> |
 
 
 
@@ -117,6 +118,19 @@ virtual void uipc::diff_sim::EnableGradFeatureOverrider::do_with_grad () = 0
 
 ```C++
 virtual bool uipc::diff_sim::EnableGradFeatureOverrider::get_is_grad_enabled () const = 0
+```
+
+
+
+
+<hr>
+
+
+
+### function ~EnableGradFeatureOverrider 
+
+```C++
+virtual uipc::diff_sim::EnableGradFeatureOverrider::~EnableGradFeatureOverrider () = default
 ```
 
 

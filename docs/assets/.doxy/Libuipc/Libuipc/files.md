@@ -27,6 +27,7 @@ Here is a list of all files with brief descriptions:
             * **file** [**type\_define.h**](backend_2type__define_8h.md)     
         * **dir** [**builtin**](dir_e46c520626162f9e42d80fd08f196511.md)     
             * **file** [**attribute\_name.h**](attribute__name_8h.md)     
+            * **file** [**backend\_name.h**](backend__name_8h.md)     
             * **file** [**constants.h**](constants_8h.md)     
             * **file** [**constitution\_type.h**](builtin_2constitution__type_8h.md)     
             * **file** [**constitution\_uid\_auto\_register.h**](constitution__uid__auto__register_8h.md)     
@@ -37,7 +38,7 @@ Here is a list of all files with brief descriptions:
             * **file** [**implicit\_geometry\_uid\_collection.h**](implicit__geometry__uid__collection_8h.md)     
             * **dir** [**details**](dir_4db2109fccbcdb4025718aaa828a1196.md)     
                 * **file** [**attribute\_name.h**](details_2attribute__name_8h.md) _This file records all the built-in attribute names in the libuipc specification._ 
-                * **file** [**backend\_name.h**](backend__name_8h.md) _This file records all the built-in backend names in the libuipc specification._ 
+                * **file** [**backend\_name.h**](details_2backend__name_8h.md) _This file records all the built-in backend names in the libuipc specification._ 
             * **file** [**uid\_info.h**](uid__info_8h.md)     
             * **file** [**uid\_register.h**](uid__register_8h.md)     
         * **dir** [**common**](dir_fe04c8fb910be76d82cd33e795163b9b.md)     
@@ -115,6 +116,7 @@ Here is a list of all files with brief descriptions:
             * **file** [**inter\_affine\_body\_extra\_constitution.h**](inter__affine__body__extra__constitution_8h.md)     
             * **file** [**inter\_primitive\_constitution.h**](inter__primitive__constitution_8h.md)     
             * **file** [**kirchhoff\_rod\_bending.h**](kirchhoff__rod__bending_8h.md)     
+            * **file** [**linear\_elastic\_shell.h**](linear__elastic__shell_8h.md)     
             * **file** [**neo\_hookean\_shell.h**](neo__hookean__shell_8h.md)     
             * **file** [**particle.h**](particle_8h.md)     
             * **file** [**soft\_position\_constraint.h**](soft__position__constraint_8h.md)     
@@ -165,8 +167,10 @@ Here is a list of all files with brief descriptions:
         * **dir** [**diff\_sim**](dir_98c941875c7e3cb13f2b177552938e34.md)     
             * **file** [**adjoint\_method\_feature.h**](adjoint__method__feature_8h.md)     
             * **file** [**enable\_grad\_feature.h**](enable__grad__feature_8h.md)     
+            * **file** [**learning\_rate\_feature.h**](learning__rate__feature_8h.md)     
             * **file** [**parameter\_collection.h**](parameter__collection_8h.md)     
             * **file** [**sparse\_coo\_view.h**](sparse__coo__view_8h.md)     
+            * **file** [**update\_parameter\_feature.h**](update__parameter__feature_8h.md)     
         * **dir** [**geometry**](dir_04894967a28d068f10a69f6e8a07a2cb.md)     
             * **file** [**abstract\_simplicial\_complex.h**](abstract__simplicial__complex_8h.md)     
             * **file** [**attribute.h**](attribute_8h.md)     

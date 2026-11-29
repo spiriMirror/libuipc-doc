@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="classuipc_1_1diff__sim_1_1LearningRateFeature" kind="class" language="C++" prot="public" final="yes">
+    <compoundname>uipc::diff_sim::LearningRateFeature</compoundname>
+    <basecompoundref refid="classuipc_1_1core_1_1Feature" prot="public" virt="non-virtual">uipc::core::Feature</basecompoundref>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="classuipc_1_1diff__sim_1_1LearningRateFeature_1afa816c61fbb2be8fe4208aeb2f0bfd5f" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>std::string_view</type>
+        <definition>std::string_view uipc::diff_sim::LearningRateFeature::FeatureName</definition>
+        <argsstring></argsstring>
+        <name>FeatureName</name>
+        <qualifiedname>uipc::diff_sim::LearningRateFeature::FeatureName</qualifiedname>
+        <initializer>= &quot;diff_sim/learning_rate&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/learning_rate_feature.h" line="19" column="39" bodyfile="include/uipc/diff_sim/learning_rate_feature.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classuipc_1_1diff__sim_1_1LearningRateFeature_1a0e76f4909b133f3b08d94684b843c43b" prot="private" static="no" mutable="no">
+        <type>S&lt; <ref refid="classuipc_1_1diff__sim_1_1LearningRateFeatureOverrider" kindref="compound">LearningRateFeatureOverrider</ref> &gt;</type>
+        <definition>S&lt;LearningRateFeatureOverrider&gt; uipc::diff_sim::LearningRateFeature::m_impl</definition>
+        <argsstring></argsstring>
+        <name>m_impl</name>
+        <qualifiedname>uipc::diff_sim::LearningRateFeature::m_impl</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/learning_rate_feature.h" line="28" column="7" bodyfile="include/uipc/diff_sim/learning_rate_feature.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classuipc_1_1diff__sim_1_1LearningRateFeature_1a825fec3be7543779a9a23958b1ba8662" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>uipc::diff_sim::LearningRateFeature::LearningRateFeature</definition>
+        <argsstring>(S&lt; LearningRateFeatureOverrider &gt; overrider)</argsstring>
+        <name>LearningRateFeature</name>
+        <qualifiedname>uipc::diff_sim::LearningRateFeature::LearningRateFeature</qualifiedname>
+        <param>
+          <type>S&lt; <ref refid="classuipc_1_1diff__sim_1_1LearningRateFeatureOverrider" kindref="compound">LearningRateFeatureOverrider</ref> &gt;</type>
+          <declname>overrider</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/learning_rate_feature.h" line="21" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="classuipc_1_1diff__sim_1_1LearningRateFeature_1a96aa96db44fd4f09b0124417e54eefd3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Float</type>
+        <definition>Float uipc::diff_sim::LearningRateFeature::learning_rate</definition>
+        <argsstring>(backend::BufferView in_aim_parms)</argsstring>
+        <name>learning_rate</name>
+        <qualifiedname>uipc::diff_sim::LearningRateFeature::learning_rate</qualifiedname>
+        <param>
+          <type><ref refid="classuipc_1_1backend_1_1BufferView" kindref="compound">backend::BufferView</ref></type>
+          <declname>in_aim_parms</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Return the admissible fraction of the proposed frame-zero parameter update. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/learning_rate_feature.h" line="24" column="11"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classuipc_1_1diff__sim_1_1LearningRateFeature_1a5f448666540b4e4c8c9a8d89e8745e19" prot="private" static="no" const="yes" explicit="no" inline="no" final="yes" virt="virtual">
+        <type>std::string_view</type>
+        <definition>virtual std::string_view uipc::diff_sim::LearningRateFeature::get_name</definition>
+        <argsstring>() const override final</argsstring>
+        <name>get_name</name>
+        <qualifiedname>uipc::diff_sim::LearningRateFeature::get_name</qualifiedname>
+        <reimplements refid="classuipc_1_1core_1_1IFeature_1a26b576454fc69d237ca8fe89cbce541e">get_name</reimplements>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/uipc/diff_sim/learning_rate_feature.h" line="27" column="37"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>uipc::core::Feature</label>
+        <link refid="classuipc_1_1core_1_1Feature"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>uipc::core::IFeature</label>
+        <link refid="classuipc_1_1core_1_1IFeature"/>
+      </node>
+      <node id="1">
+        <label>uipc::diff_sim::LearningRateFeature</label>
+        <link refid="classuipc_1_1diff__sim_1_1LearningRateFeature"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>uipc::core::Feature</label>
+        <link refid="classuipc_1_1core_1_1Feature"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>uipc::core::IFeature</label>
+        <link refid="classuipc_1_1core_1_1IFeature"/>
+      </node>
+      <node id="1">
+        <label>uipc::diff_sim::LearningRateFeature</label>
+        <link refid="classuipc_1_1diff__sim_1_1LearningRateFeature"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="include/uipc/diff_sim/learning_rate_feature.h" line="16" column="1" bodyfile="include/uipc/diff_sim/learning_rate_feature.h" bodystart="17" bodyend="29"/>
+    <listofallmembers>
+      <member refid="classuipc_1_1diff__sim_1_1LearningRateFeature_1afa816c61fbb2be8fe4208aeb2f0bfd5f" prot="public" virt="non-virtual"><scope>uipc::diff_sim::LearningRateFeature</scope><name>FeatureName</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1LearningRateFeature_1a5f448666540b4e4c8c9a8d89e8745e19" prot="private" virt="virtual"><scope>uipc::diff_sim::LearningRateFeature</scope><name>get_name</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1LearningRateFeature_1a96aa96db44fd4f09b0124417e54eefd3" prot="public" virt="non-virtual"><scope>uipc::diff_sim::LearningRateFeature</scope><name>learning_rate</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1LearningRateFeature_1a825fec3be7543779a9a23958b1ba8662" prot="public" virt="non-virtual"><scope>uipc::diff_sim::LearningRateFeature</scope><name>LearningRateFeature</name></member>
+      <member refid="classuipc_1_1diff__sim_1_1LearningRateFeature_1a0e76f4909b133f3b08d94684b843c43b" prot="private" virt="non-virtual"><scope>uipc::diff_sim::LearningRateFeature</scope><name>m_impl</name></member>
+      <member refid="classuipc_1_1core_1_1IFeature_1acc3fc7569d0e68fa66ff1d77e9170775" prot="public" virt="non-virtual"><scope>uipc::diff_sim::LearningRateFeature</scope><name>name</name></member>
+      <member refid="classuipc_1_1core_1_1IFeature_1ab0df15502507d511d2182c9a3a6435ba" prot="public" virt="non-virtual"><scope>uipc::diff_sim::LearningRateFeature</scope><name>type_name</name></member>
+      <member refid="classuipc_1_1core_1_1IFeature_1a9e377e68ea6ab0fcfbc2a2e19c9060bd" prot="public" virt="virtual"><scope>uipc::diff_sim::LearningRateFeature</scope><name>~IFeature</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>
