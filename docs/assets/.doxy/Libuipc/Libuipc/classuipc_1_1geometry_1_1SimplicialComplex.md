@@ -244,6 +244,7 @@ See [uipc::geometry::IGeometry](classuipc_1_1geometry_1_1IGeometry.md)
 
 | Type | Name |
 | ---: | :--- |
+| virtual void | [**do\_build\_from\_attribute\_collections**](#function-do_build_from_attribute_collections) (span&lt; const std::string &gt; names, span&lt; const [**AttributeCollection**](classuipc_1_1geometry_1_1AttributeCollection.md) \* &gt; collections) override<br> |
 | virtual S&lt; [**IGeometry**](classuipc_1_1geometry_1_1IGeometry.md) &gt; | [**do\_clone**](#function-do_clone) () override const<br> |
 | virtual std::string\_view | [**get\_type**](#function-get_type) () noexcept override const<br> |
 
@@ -797,6 +798,24 @@ CVertexAttributes uipc::geometry::SimplicialComplex::vertices () noexcept const
 <hr>
 ## Protected Functions Documentation
 
+
+
+
+### function do\_build\_from\_attribute\_collections 
+
+```C++
+virtual void uipc::geometry::SimplicialComplex::do_build_from_attribute_collections (
+    span< const std::string > names,
+    span< const AttributeCollection * > collections
+) override
+```
+
+
+
+Implements [*uipc::geometry::Geometry::do\_build\_from\_attribute\_collections*](classuipc_1_1geometry_1_1Geometry.md#function-do_build_from_attribute_collections)
+
+
+<hr>
 
 
 

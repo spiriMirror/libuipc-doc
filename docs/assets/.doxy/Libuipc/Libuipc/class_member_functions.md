@@ -195,7 +195,7 @@
 * **do\_make\_owned** ([**uipc::geometry::AttributeSlot**](classuipc_1_1geometry_1_1AttributeSlot.md), [**uipc::geometry::IAttributeSlot**](classuipc_1_1geometry_1_1IAttributeSlot.md))
 * **do\_share\_from** ([**uipc::geometry::AttributeSlot**](classuipc_1_1geometry_1_1AttributeSlot.md), [**uipc::geometry::IAttributeSlot**](classuipc_1_1geometry_1_1IAttributeSlot.md))
 * **DeserialSharedAttributeContext** ([**uipc::geometry::DeserialSharedAttributeContext**](classuipc_1_1geometry_1_1DeserialSharedAttributeContext.md))
-* **do\_build\_from\_attribute\_collections** ([**uipc::geometry::Geometry**](classuipc_1_1geometry_1_1Geometry.md), [**uipc::geometry::IGeometry**](classuipc_1_1geometry_1_1IGeometry.md))
+* **do\_build\_from\_attribute\_collections** ([**uipc::geometry::Geometry**](classuipc_1_1geometry_1_1Geometry.md), [**uipc::geometry::IGeometry**](classuipc_1_1geometry_1_1IGeometry.md), [**uipc::geometry::SimplicialComplex**](classuipc_1_1geometry_1_1SimplicialComplex.md))
 * **do\_collect\_attribute\_collections** ([**uipc::geometry::Geometry**](classuipc_1_1geometry_1_1Geometry.md), [**uipc::geometry::IGeometry**](classuipc_1_1geometry_1_1IGeometry.md))
 * **do\_update\_from** ([**uipc::geometry::Geometry**](classuipc_1_1geometry_1_1Geometry.md), [**uipc::geometry::IGeometry**](classuipc_1_1geometry_1_1IGeometry.md))
 * **detect** ([**uipc::geometry::Octree**](classuipc_1_1geometry_1_1Octree.md))

@@ -150,6 +150,7 @@
 * **m\_constitution\_tabular** ([**uipc::core::internal::Scene**](classuipc_1_1core_1_1internal_1_1Scene.md))
 * **m\_pending** ([**uipc::core::internal::Scene**](classuipc_1_1core_1_1internal_1_1Scene.md))
 * **m\_started** ([**uipc::core::internal::Scene**](classuipc_1_1core_1_1internal_1_1Scene.md))
+* **m\_initialized** ([**uipc::core::internal::World**](classuipc_1_1core_1_1internal_1_1World.md))
 * **m\_sanity\_checker** ([**uipc::core::internal::World**](classuipc_1_1core_1_1internal_1_1World.md))
 * **m\_valid** ([**uipc::core::internal::World**](classuipc_1_1core_1_1internal_1_1World.md))
 * **m\_selection\_version** ([**uipc::diff\_sim::AdjointMethodFeature**](classuipc_1_1diff__sim_1_1AdjointMethodFeature.md))

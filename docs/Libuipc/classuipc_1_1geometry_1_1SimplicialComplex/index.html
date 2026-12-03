@@ -3853,6 +3853,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#function-do_build_from_attribute_collections" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function do_build_from_attribute_collections
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#function-do_clone" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4209,6 +4220,10 @@
 </thead>
 <tbody>
 <tr>
+<td style="text-align: right;">virtual void</td>
+<td style="text-align: left;"><a href="#function-do_build_from_attribute_collections"><strong>do_build_from_attribute_collections</strong></a> (span&lt; const std::string &gt; names, span&lt; const <a href="../classuipc_1_1geometry_1_1AttributeCollection/"><strong>AttributeCollection</strong></a> * &gt; collections) override<br></td>
+</tr>
+<tr>
 <td style="text-align: right;">virtual S&lt; <a href="../classuipc_1_1geometry_1_1IGeometry/"><strong>IGeometry</strong></a> &gt;</td>
 <td style="text-align: left;"><a href="#function-do_clone"><strong>do_clone</strong></a> () override const<br></td>
 </tr>
@@ -4490,22 +4505,31 @@
 </span></code></pre></div>
 <hr>
 <h2 id="protected-functions-documentation">Protected Functions Documentation</h2>
+<h3 id="function-do_build_from_attribute_collections">function do_build_from_attribute_collections</h3>
+<div class="language-C++ highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="k">virtual</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">uipc</span><span class="o">::</span><span class="n">geometry</span><span class="o">::</span><span class="n">SimplicialComplex</span><span class="o">::</span><span class="n">do_build_from_attribute_collections</span><span class="w"> </span><span class="p">(</span>
+</span><span id="__span-26-2"><a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a><span class="w">    </span><span class="n">span</span><span class="o">&lt;</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">names</span><span class="p">,</span>
+</span><span id="__span-26-3"><a id="__codelineno-26-3" name="__codelineno-26-3" href="#__codelineno-26-3"></a><span class="w">    </span><span class="n">span</span><span class="o">&lt;</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">AttributeCollection</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">collections</span>
+</span><span id="__span-26-4"><a id="__codelineno-26-4" name="__codelineno-26-4" href="#__codelineno-26-4"></a><span class="p">)</span><span class="w"> </span><span class="k">override</span>
+</span></code></pre></div>
+<p>Implements <a href="../classuipc_1_1geometry_1_1Geometry/#function-do_build_from_attribute_collections"><em>uipc::geometry::Geometry::do_build_from_attribute_collections</em></a></p>
+<hr>
+
 <h3 id="function-do_clone">function do_clone</h3>
-<div class="language-C++ highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="k">virtual</span><span class="w"> </span><span class="n">S</span><span class="o">&lt;</span><span class="w"> </span><span class="n">IGeometry</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">uipc</span><span class="o">::</span><span class="n">geometry</span><span class="o">::</span><span class="n">SimplicialComplex</span><span class="o">::</span><span class="n">do_clone</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">const</span>
+<div class="language-C++ highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="k">virtual</span><span class="w"> </span><span class="n">S</span><span class="o">&lt;</span><span class="w"> </span><span class="n">IGeometry</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">uipc</span><span class="o">::</span><span class="n">geometry</span><span class="o">::</span><span class="n">SimplicialComplex</span><span class="o">::</span><span class="n">do_clone</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">const</span>
 </span></code></pre></div>
 <p>Implements <a href="../classuipc_1_1geometry_1_1Geometry/#function-do_clone"><em>uipc::geometry::Geometry::do_clone</em></a></p>
 <hr>
 
 <h3 id="function-get_type">function get_type</h3>
-<div class="language-C++ highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="k">virtual</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">uipc</span><span class="o">::</span><span class="n">geometry</span><span class="o">::</span><span class="n">SimplicialComplex</span><span class="o">::</span><span class="n">get_type</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="k">noexcept</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">const</span>
+<div class="language-C++ highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="k">virtual</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string_view</span><span class="w"> </span><span class="n">uipc</span><span class="o">::</span><span class="n">geometry</span><span class="o">::</span><span class="n">SimplicialComplex</span><span class="o">::</span><span class="n">get_type</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="k">noexcept</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">const</span>
 </span></code></pre></div>
 <p>Implements <a href="../classuipc_1_1geometry_1_1Geometry/#function-get_type"><em>uipc::geometry::Geometry::get_type</em></a></p>
 <hr>
 <h2 id="friends-documentation">Friends Documentation</h2>
 <h3 id="friend-formatter-simplicialcomplex">friend formatter&lt; SimplicialComplex &gt;</h3>
-<div class="language-C++ highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="k">struct</span><span class="w"> </span><span class="nc">uipc</span><span class="o">::</span><span class="n">geometry</span><span class="o">::</span><span class="n">SimplicialComplex</span><span class="o">::</span><span class="n">formatter</span><span class="o">&lt;</span><span class="w"> </span><span class="n">SimplicialComplex</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="p">(</span>
-</span><span id="__span-28-2"><a id="__codelineno-28-2" name="__codelineno-28-2" href="#__codelineno-28-2"></a><span class="w">    </span><span class="n">fmt</span><span class="o">::</span><span class="n">formatter</span><span class="o">&lt;</span><span class="w"> </span><span class="n">SimplicialComplex</span><span class="w"> </span><span class="o">&gt;</span>
-</span><span id="__span-28-3"><a id="__codelineno-28-3" name="__codelineno-28-3" href="#__codelineno-28-3"></a><span class="p">)</span><span class="w"> </span>
+<div class="language-C++ highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a><span class="k">struct</span><span class="w"> </span><span class="nc">uipc</span><span class="o">::</span><span class="n">geometry</span><span class="o">::</span><span class="n">SimplicialComplex</span><span class="o">::</span><span class="n">formatter</span><span class="o">&lt;</span><span class="w"> </span><span class="n">SimplicialComplex</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="p">(</span>
+</span><span id="__span-29-2"><a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a><span class="w">    </span><span class="n">fmt</span><span class="o">::</span><span class="n">formatter</span><span class="o">&lt;</span><span class="w"> </span><span class="n">SimplicialComplex</span><span class="w"> </span><span class="o">&gt;</span>
+</span><span id="__span-29-3"><a id="__codelineno-29-3" name="__codelineno-29-3" href="#__codelineno-29-3"></a><span class="p">)</span><span class="w"> </span>
 </span></code></pre></div>
 <hr>
 
