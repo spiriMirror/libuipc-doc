@@ -10,6 +10,7 @@
 
 
 
+* `#include <uipc/common/smart_pointer.h>`
 * `#include <uipc/core/scene.h>`
 * `#include <uipc/common/exception.h>`
 * `#include <uipc/geometry/simplicial_complex.h>`
@@ -40,6 +41,7 @@
 | ---: | :--- |
 | class | [**SceneIO**](classuipc_1_1core_1_1SceneIO.md) <br> |
 | class | [**SceneIOError**](classuipc_1_1core_1_1SceneIOError.md) <br> |
+| class | [**SceneSurfaceCache**](classuipc_1_1core_1_1SceneSurfaceCache.md) <br> |
 
 
 

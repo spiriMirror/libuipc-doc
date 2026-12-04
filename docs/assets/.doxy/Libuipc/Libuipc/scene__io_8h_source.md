@@ -9,6 +9,7 @@
 
 ```C++
 #pragma once
+#include <uipc/common/smart_pointer.h>
 #include <uipc/core/scene.h>
 #include <uipc/common/exception.h>
 #include <uipc/geometry/simplicial_complex.h>
@@ -45,6 +46,39 @@ class UIPC_IO_API SceneIO
   private:
     Scene& m_scene;
     void   write_surface_obj(std::string_view filename);
+};
+
+class UIPC_IO_API SceneSurfaceCache
+{
+    class Impl;
+
+  public:
+    enum class UpdateStatus : IndexT
+    {
+        Unchanged        = 0,
+        PositionsUpdated = 1,
+        TopologyRebuilt  = 2,
+    };
+
+    SceneSurfaceCache(Scene& scene, IndexT dim = 2);
+    ~SceneSurfaceCache();
+    SceneSurfaceCache(SceneSurfaceCache&&) noexcept;
+    SceneSurfaceCache& operator=(SceneSurfaceCache&&) noexcept;
+    SceneSurfaceCache(const SceneSurfaceCache&)            = delete;
+    SceneSurfaceCache& operator=(const SceneSurfaceCache&) = delete;
+
+    UpdateStatus update();
+
+    void invalidate() noexcept;
+
+    [[nodiscard]] const geometry::SimplicialComplex& surface() const noexcept;
+
+    [[nodiscard]] span<const Vector3> positions() const noexcept;
+
+    [[nodiscard]] IndexT dim() const noexcept;
+
+  private:
+    U<Impl> m_impl;
 };
 
 class UIPC_IO_API SceneIOError : public Exception

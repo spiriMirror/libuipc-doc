@@ -131,6 +131,7 @@ This inheritance list is sorted roughly, but not completely, alphabetically:
 * **class** [**uipc::core::SceneIO**](classuipc_1_1core_1_1SceneIO.md) 
 * **class** [**uipc::core::SceneSnapshot**](classuipc_1_1core_1_1SceneSnapshot.md) 
 * **class** [**uipc::core::SceneSnapshotCommit**](classuipc_1_1core_1_1SceneSnapshotCommit.md) 
+* **class** [**uipc::core::SceneSurfaceCache**](classuipc_1_1core_1_1SceneSurfaceCache.md) 
 * **class** [**uipc::core::SubsceneElement**](classuipc_1_1core_1_1SubsceneElement.md) 
 * **class** [**uipc::core::SubsceneModel**](classuipc_1_1core_1_1SubsceneModel.md) 
 * **class** [**uipc::core::SubsceneModelCollectionT**](classuipc_1_1core_1_1SubsceneModelCollectionT.md) 

@@ -425,6 +425,8 @@
 ([**uipc::core**](namespaceuipc_1_1core.md))
 * [**SceneSnapshotCommit**](classuipc_1_1core_1_1SceneSnapshotCommit.md)
 ([**uipc::core**](namespaceuipc_1_1core.md))
+* [**SceneSurfaceCache**](classuipc_1_1core_1_1SceneSurfaceCache.md)
+([**uipc::core**](namespaceuipc_1_1core.md))
 * [**SceneVisitor**](classuipc_1_1backend_1_1SceneVisitor.md)
 ([**uipc::backend**](namespaceuipc_1_1backend.md))
 * [**ScopedTimer**](classuipc_1_1details_1_1ScopedTimer.md)

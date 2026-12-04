@@ -159,6 +159,7 @@ Here are the classes, structs, unions and interfaces with brief descriptions:
         * **class** [**SceneIOError**](classuipc_1_1core_1_1SceneIOError.md)     
         * **class** [**SceneSnapshot**](classuipc_1_1core_1_1SceneSnapshot.md)     
         * **class** [**SceneSnapshotCommit**](classuipc_1_1core_1_1SceneSnapshotCommit.md)     
+        * **class** [**SceneSurfaceCache**](classuipc_1_1core_1_1SceneSurfaceCache.md)     
         * **class** [**SubsceneElement**](classuipc_1_1core_1_1SubsceneElement.md)     
         * **class** [**SubsceneModel**](classuipc_1_1core_1_1SubsceneModel.md)     
         * **class** [**SubsceneModelCollectionT**](classuipc_1_1core_1_1SubsceneModelCollectionT.md)     

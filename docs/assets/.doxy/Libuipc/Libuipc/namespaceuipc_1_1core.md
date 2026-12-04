@@ -80,6 +80,7 @@
 | class | [**SceneIOError**](classuipc_1_1core_1_1SceneIOError.md) <br> |
 | class | [**SceneSnapshot**](classuipc_1_1core_1_1SceneSnapshot.md) <br> |
 | class | [**SceneSnapshotCommit**](classuipc_1_1core_1_1SceneSnapshotCommit.md) <br> |
+| class | [**SceneSurfaceCache**](classuipc_1_1core_1_1SceneSurfaceCache.md) <br> |
 | class | [**SubsceneElement**](classuipc_1_1core_1_1SubsceneElement.md) <br> |
 | class | [**SubsceneModel**](classuipc_1_1core_1_1SubsceneModel.md) <br> |
 | class | [**SubsceneModelCollectionT**](classuipc_1_1core_1_1SubsceneModelCollectionT.md) &lt;IsConst&gt;<br> |
