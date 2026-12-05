@@ -105,6 +105,11 @@
 * **mesh\_partition** ([**uipc::geometry**](namespaceuipc_1_1geometry.md))
 
 
+## n
+
+* **next\_attribute\_time\_point** ([**uipc::geometry**](namespaceuipc_1_1geometry.md))
+
+
 ## o
 
 * **operator""\_GPa** ([**uipc**](namespaceuipc.md))

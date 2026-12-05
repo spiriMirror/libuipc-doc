@@ -142,6 +142,7 @@
 |  UIPC\_GEOMETRY\_API [**SimplicialComplex**](classuipc_1_1geometry_1_1SimplicialComplex.md) | [**merge**](#function-merge) (span&lt; const [**SimplicialComplex**](classuipc_1_1geometry_1_1SimplicialComplex.md) &gt; complexes) <br> |
 |  UIPC\_GEOMETRY\_API [**SimplicialComplex**](classuipc_1_1geometry_1_1SimplicialComplex.md) | [**merge**](#function-merge) (std::initializer\_list&lt; const [**SimplicialComplex**](classuipc_1_1geometry_1_1SimplicialComplex.md) \* &gt; && complexes) <br> |
 |  void UIPC\_GEOMETRY\_API | [**mesh\_partition**](#function-mesh_partition) ([**SimplicialComplex**](classuipc_1_1geometry_1_1SimplicialComplex.md) & sc, SizeT part\_max\_size) <br>_partition the simplicial complex_  |
+|  UIPC\_CORE\_API TimePoint | [**next\_attribute\_time\_point**](#function-next_attribute_time_point) () noexcept<br> |
 |  UIPC\_CORE\_API [**AttributeCollection**](classuipc_1_1geometry_1_1AttributeCollection.md) & | [**operator+=**](#function-operator) ([**AttributeCollection**](classuipc_1_1geometry_1_1AttributeCollection.md) & dst, const [**AttributeCollectionCommit**](classuipc_1_1geometry_1_1AttributeCollectionCommit.md) & inc) <br> |
 |  UIPC\_CORE\_API [**GeometryCollection**](classuipc_1_1geometry_1_1GeometryCollection.md) & | [**operator+=**](#function-operator_1) ([**GeometryCollection**](classuipc_1_1geometry_1_1GeometryCollection.md) & dst, const [**GeometryCollectionCommit**](classuipc_1_1geometry_1_1GeometryCollectionCommit.md) & inc) <br> |
 |  UIPC\_CORE\_API [**Geometry**](classuipc_1_1geometry_1_1Geometry.md) & | [**operator+=**](#function-operator_2) ([**Geometry**](classuipc_1_1geometry_1_1Geometry.md) & base, const [**GeometryCommit**](classuipc_1_1geometry_1_1GeometryCommit.md) & inc) <br> |
@@ -1221,6 +1222,19 @@ create a `mesh_part` &lt;IndexT&gt; attribute on the simplicial complex' vertice
 
 
         
+
+<hr>
+
+
+
+### function next\_attribute\_time\_point 
+
+```C++
+UIPC_CORE_API TimePoint uipc::geometry::next_attribute_time_point () noexcept
+```
+
+
+
 
 <hr>
 

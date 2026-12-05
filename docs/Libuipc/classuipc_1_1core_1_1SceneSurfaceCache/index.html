@@ -3561,10 +3561,32 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#function-positions_buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function positions_buffer
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#function-surface" class="md-nav__link">
     <span class="md-ellipsis">
       
         function surface
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-surface_shared" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function surface_shared
       
     </span>
   </a>
@@ -3677,8 +3699,16 @@
 <td style="text-align: left;"><a href="#function-positions"><strong>positions</strong></a> () noexcept const<br><em>Contiguous world-space surface vertex positions kept up to date by</em> <a href="./#function-update"><em><strong>update()</strong></em></a> <em>.</em></td>
 </tr>
 <tr>
+<td style="text-align: right;">S&lt; const vector&lt; Vector3 &gt; &gt;</td>
+<td style="text-align: left;"><a href="#function-positions_buffer"><strong>positions_buffer</strong></a> () noexcept const<br></td>
+</tr>
+<tr>
 <td style="text-align: right;">const <a href="../classuipc_1_1geometry_1_1SimplicialComplex/"><strong>geometry::SimplicialComplex</strong></a> &amp;</td>
 <td style="text-align: left;"><a href="#function-surface"><strong>surface</strong></a> () noexcept const<br><em>Merged surface mesh from the latest topology rebuild.</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">S&lt; <a href="../classuipc_1_1geometry_1_1SimplicialComplex/"><strong>geometry::SimplicialComplex</strong></a> &gt;</td>
+<td style="text-align: left;"><a href="#function-surface_shared"><strong>surface_shared</strong></a> () noexcept const<br></td>
 </tr>
 <tr>
 <td style="text-align: right;">UpdateStatus</td>
@@ -3754,21 +3784,31 @@
 </span></code></pre></div>
 <hr>
 
+<h3 id="function-positions_buffer">function positions_buffer</h3>
+<div class="language-C++ highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="n">S</span><span class="o">&lt;</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">vector</span><span class="o">&lt;</span><span class="w"> </span><span class="n">Vector3</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">uipc</span><span class="o">::</span><span class="n">core</span><span class="o">::</span><span class="n">SceneSurfaceCache</span><span class="o">::</span><span class="n">positions_buffer</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="k">noexcept</span><span class="w"> </span><span class="k">const</span>
+</span></code></pre></div>
+<hr>
+
 <h3 id="function-surface">function surface</h3>
 <p><em>Merged surface mesh from the latest topology rebuild.</em> 
-</p><div class="language-C++ highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="k">const</span><span class="w"> </span><span class="n">geometry</span><span class="o">::</span><span class="n">SimplicialComplex</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">uipc</span><span class="o">::</span><span class="n">core</span><span class="o">::</span><span class="n">SceneSurfaceCache</span><span class="o">::</span><span class="n">surface</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="k">noexcept</span><span class="w"> </span><span class="k">const</span>
+</p><div class="language-C++ highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="k">const</span><span class="w"> </span><span class="n">geometry</span><span class="o">::</span><span class="n">SimplicialComplex</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">uipc</span><span class="o">::</span><span class="n">core</span><span class="o">::</span><span class="n">SceneSurfaceCache</span><span class="o">::</span><span class="n">surface</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="k">noexcept</span><span class="w"> </span><span class="k">const</span>
+</span></code></pre></div>
+<hr>
+
+<h3 id="function-surface_shared">function surface_shared</h3>
+<div class="language-C++ highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="n">S</span><span class="o">&lt;</span><span class="w"> </span><span class="n">geometry</span><span class="o">::</span><span class="n">SimplicialComplex</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">uipc</span><span class="o">::</span><span class="n">core</span><span class="o">::</span><span class="n">SceneSurfaceCache</span><span class="o">::</span><span class="n">surface_shared</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="k">noexcept</span><span class="w"> </span><span class="k">const</span>
 </span></code></pre></div>
 <hr>
 
 <h3 id="function-update">function update</h3>
 <p><em>Synchronize cached surface positions and topology with the scene.</em> 
-</p><div class="language-C++ highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="n">UpdateStatus</span><span class="w"> </span><span class="n">uipc</span><span class="o">::</span><span class="n">core</span><span class="o">::</span><span class="n">SceneSurfaceCache</span><span class="o">::</span><span class="n">update</span><span class="w"> </span><span class="p">()</span><span class="w"> </span>
+</p><div class="language-C++ highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="n">UpdateStatus</span><span class="w"> </span><span class="n">uipc</span><span class="o">::</span><span class="n">core</span><span class="o">::</span><span class="n">SceneSurfaceCache</span><span class="o">::</span><span class="n">update</span><span class="w"> </span><span class="p">()</span><span class="w"> </span>
 </span></code></pre></div>
 <p>Tracks geometry slot identity, instance/vertex/edge/triangle counts, and attribute modification timestamps (topo, is_surf, thickness). When topology is unchanged, only geometries with modified positions or transforms are re-gathered into the contiguous position buffer. When topology changes, the merged surface is rebuilt cleanly. </p>
 <hr>
 
 <h3 id="function-scenesurfacecache">function ~SceneSurfaceCache</h3>
-<div class="language-C++ highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="n">uipc</span><span class="o">::</span><span class="n">core</span><span class="o">::</span><span class="n">SceneSurfaceCache</span><span class="o">::~</span><span class="n">SceneSurfaceCache</span><span class="w"> </span><span class="p">()</span><span class="w"> </span>
+<div class="language-C++ highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="n">uipc</span><span class="o">::</span><span class="n">core</span><span class="o">::</span><span class="n">SceneSurfaceCache</span><span class="o">::~</span><span class="n">SceneSurfaceCache</span><span class="w"> </span><span class="p">()</span><span class="w"> </span>
 </span></code></pre></div>
 <hr>
 

@@ -64,7 +64,9 @@
 |  SceneSurfaceCache & | [**operator=**](#function-operator) (SceneSurfaceCache &&) noexcept<br> |
 |  SceneSurfaceCache & | [**operator=**](#function-operator_1) (const SceneSurfaceCache &) = delete<br> |
 |  span&lt; const Vector3 &gt; | [**positions**](#function-positions) () noexcept const<br>_Contiguous world-space surface vertex positions kept up to date by_ [_**update()**_](classuipc_1_1core_1_1SceneSurfaceCache.md#function-update) _._ |
+|  S&lt; const vector&lt; Vector3 &gt; &gt; | [**positions\_buffer**](#function-positions_buffer) () noexcept const<br> |
 |  const [**geometry::SimplicialComplex**](classuipc_1_1geometry_1_1SimplicialComplex.md) & | [**surface**](#function-surface) () noexcept const<br>_Merged surface mesh from the latest topology rebuild._  |
+|  S&lt; [**geometry::SimplicialComplex**](classuipc_1_1geometry_1_1SimplicialComplex.md) &gt; | [**surface\_shared**](#function-surface_shared) () noexcept const<br> |
 |  UpdateStatus | [**update**](#function-update) () <br>_Synchronize cached surface positions and topology with the scene._  |
 |   | [**~SceneSurfaceCache**](#function-scenesurfacecache) () <br> |
 
@@ -237,11 +239,37 @@ span< const Vector3 > uipc::core::SceneSurfaceCache::positions () noexcept const
 
 
 
+### function positions\_buffer 
+
+```C++
+S< const vector< Vector3 > > uipc::core::SceneSurfaceCache::positions_buffer () noexcept const
+```
+
+
+
+
+<hr>
+
+
+
 ### function surface 
 
 _Merged surface mesh from the latest topology rebuild._ 
 ```C++
 const geometry::SimplicialComplex & uipc::core::SceneSurfaceCache::surface () noexcept const
+```
+
+
+
+
+<hr>
+
+
+
+### function surface\_shared 
+
+```C++
+S< geometry::SimplicialComplex > uipc::core::SceneSurfaceCache::surface_shared () noexcept const
 ```
 
 

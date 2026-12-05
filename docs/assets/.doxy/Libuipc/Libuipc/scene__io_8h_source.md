@@ -72,8 +72,10 @@ class UIPC_IO_API SceneSurfaceCache
     void invalidate() noexcept;
 
     [[nodiscard]] const geometry::SimplicialComplex& surface() const noexcept;
+    [[nodiscard]] S<geometry::SimplicialComplex> surface_shared() const noexcept;
 
-    [[nodiscard]] span<const Vector3> positions() const noexcept;
+    [[nodiscard]] span<const Vector3>      positions() const noexcept;
+    [[nodiscard]] S<const vector<Vector3>> positions_buffer() const noexcept;
 
     [[nodiscard]] IndexT dim() const noexcept;
 
