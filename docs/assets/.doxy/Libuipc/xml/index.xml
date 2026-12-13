@@ -1765,6 +1765,7 @@
   </compound>
   <compound refid="classuipc_1_1core_1_1internal_1_1Scene" kind="class"><name>uipc::core::internal::Scene</name>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1ac988f6d3b7423c3baf917364c176d168" kind="friend"><name>core::Scene</name></member>
+    <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a10ee0c8cdcd90bf7634450179f9c3081" kind="friend"><name>backend::AnimatorVisitor</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a5442026a3255d48944e4b004fc76c2c5" kind="variable"><name>m_config</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a1814c99d5e70b101ce7b2a8cac201d3a" kind="variable"><name>m_contact_tabular</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a8431517f184bf71d06c778b253b1cafd" kind="variable"><name>m_subscene_tabular</name></member>
@@ -1776,7 +1777,8 @@
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1ac2f993f895243fdc3ceee5835b2d097d" kind="variable"><name>m_rest_geometries</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1af5d5f152b9746e5e157b85d6306b8797" kind="variable"><name>m_started</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a33eaa41556493bc4c7f50e38b4e18656" kind="variable"><name>m_pending</name></member>
-    <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a3647d9416011440f37728b5003181722" kind="variable"><name>m_world</name></member>
+    <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a5c57387b3d057e5cad26c4a723f092bd" kind="variable"><name>m_updating_animations</name></member>
+    <member refid="classuipc_1_1core_1_1internal_1_1Scene_1ac090a3867756c89b23dbcfcae4e393ea" kind="variable"><name>m_world</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1ab15021ab0833c5b9a33ac8b668866391" kind="function"><name>Scene</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1aa5421525e1c6c7b8cc86a357ee9dddcb" kind="function"><name>~Scene</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a5f7c9ec240fef67b41113bd64cba7f8a" kind="function"><name>init</name></member>
@@ -1788,6 +1790,7 @@
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a51a01de91ac7457d661f4d7f8393aff7" kind="function"><name>dt</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1af68bafb8b871c69cf23057a6c870fd92" kind="function"><name>is_started</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a632426cf1ac768e925d6bf1dde2400e4" kind="function"><name>is_pending</name></member>
+    <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a72ba6dc5e13ee0be067616dea22bd43a" kind="function"><name>check_animation_mutation</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a4f9df429b4c6a9dc0ead60911657b1a5" kind="function"><name>contact_tabular</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a80cc3951474bda31fd41a8a634de209e" kind="function"><name>contact_tabular</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a13de86ade8f806bd5b5c237f28f208f6" kind="function"><name>subscene_tabular</name></member>
@@ -1801,6 +1804,7 @@
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a6cd40d06f885bcb26f2b37cc952c328e" kind="function"><name>world</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1aea91c10560e1420af05c032a1d3f9b06" kind="function"><name>objects</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1ac8e3b995a12f313a5259f8db5617a7b1" kind="function"><name>objects</name></member>
+    <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a0dd738c7ebc463eb79285d919d057a2f" kind="function"><name>live_objects</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a08ec0c0e1f6690b5693237a7d7841b98" kind="function"><name>geometries</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1af99f362904c91899a0f825572d898f34" kind="function"><name>geometries</name></member>
     <member refid="classuipc_1_1core_1_1internal_1_1Scene_1a3fe87872e3085289a03515b52be72837" kind="function"><name>rest_geometries</name></member>
@@ -1878,6 +1882,7 @@
     <member refid="classuipc_1_1core_1_1SceneSnapshot_1a35a958ce3ed751309c9a9cbbb1aa1b14" kind="friend"><name>SceneSnapshotCommit</name></member>
     <member refid="classuipc_1_1core_1_1SceneSnapshot_1aace72bb27f976f9bf22d4ef1f887c0a6" kind="friend"><name>SceneFactory</name></member>
     <member refid="classuipc_1_1core_1_1SceneSnapshot_1a289c0de9ec996ec2cfc69d6d68000255" kind="variable"><name>m_config</name></member>
+    <member refid="classuipc_1_1core_1_1SceneSnapshot_1a98a8428418af938fa6931374f85e453e" kind="variable"><name>m_diff_parameters</name></member>
     <member refid="classuipc_1_1core_1_1SceneSnapshot_1a93e8750c87658dafff8ece3b61415b06" kind="variable"><name>m_object_collection</name></member>
     <member refid="classuipc_1_1core_1_1SceneSnapshot_1a447a961bbaf6693c768d730cc01963f8" kind="variable"><name>m_geometries</name></member>
     <member refid="classuipc_1_1core_1_1SceneSnapshot_1a40ffeb23657d199ede696d31de6031d0" kind="variable"><name>m_rest_geometries</name></member>
@@ -1901,6 +1906,7 @@
     <member refid="classuipc_1_1core_1_1SceneSnapshotCommit_1a6f395a8fc959e298cc07ba04c19b5354" kind="friend"><name>operator-</name></member>
     <member refid="classuipc_1_1core_1_1SceneSnapshotCommit_1ab9674ff2bb0f89dbaf82c07d0b31c79d" kind="variable"><name>m_is_valid</name></member>
     <member refid="classuipc_1_1core_1_1SceneSnapshotCommit_1a25691d9121f163954ff93f3fe3ad2e81" kind="variable"><name>m_config</name></member>
+    <member refid="classuipc_1_1core_1_1SceneSnapshotCommit_1ab49508bf95544e5f91119f904c6b51b6" kind="variable"><name>m_diff_parameters</name></member>
     <member refid="classuipc_1_1core_1_1SceneSnapshotCommit_1a7c54f34813208dcdc95036c62411e7a8" kind="variable"><name>m_object_collection</name></member>
     <member refid="classuipc_1_1core_1_1SceneSnapshotCommit_1ac33b04e32a69af2ba83f1c9d07ecee4f" kind="variable"><name>m_contact_elements</name></member>
     <member refid="classuipc_1_1core_1_1SceneSnapshotCommit_1abd6fed1dd3d60bb53185dd886e71431c" kind="variable"><name>m_subscene_elements</name></member>

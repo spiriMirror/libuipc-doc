@@ -3587,7 +3587,10 @@ copy in the core repository. The benchmark entry points are under
 </span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>python<span class="w"> </span>scripts/run_benchmark.py<span class="w"> </span>run<span class="w"> </span>stiff-gipc-case2<span class="w"> </span>--quick
 </span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>python<span class="w"> </span>scripts/run_benchmark.py<span class="w"> </span>run<span class="w"> </span>stiff-gipc-case2<span class="w"> </span>--frames<span class="w"> </span><span class="m">250</span>
 </span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>python<span class="w"> </span>scripts/run_benchmark.py<span class="w"> </span>run<span class="w"> </span>mas-bunny<span class="w"> </span>--frames<span class="w"> </span><span class="m">100</span>
-</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>python<span class="w"> </span>scripts/run_benchmark.py<span class="w"> </span>run<span class="w"> </span>cube-wall-cloth<span class="w"> </span>--frames<span class="w"> </span><span class="m">100</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>python<span class="w"> </span>scripts/run_benchmark.py<span class="w"> </span>run<span class="w"> </span>abd-fem-cube-stack<span class="w"> </span>--frames<span class="w"> </span><span class="m">100</span>
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>python<span class="w"> </span>scripts/run_benchmark.py<span class="w"> </span>run<span class="w"> </span>pinned-cloth<span class="w"> </span>--frames<span class="w"> </span><span class="m">100</span>
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>python<span class="w"> </span>scripts/run_benchmark.py<span class="w"> </span>run<span class="w"> </span>twisting-bar<span class="w"> </span>--frames<span class="w"> </span><span class="m">100</span>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>python<span class="w"> </span>scripts/run_benchmark.py<span class="w"> </span>run<span class="w"> </span>cube-wall-cloth<span class="w"> </span>--frames<span class="w"> </span><span class="m">100</span>
 </span></code></pre></div>
 <p>Choose a workload by problem size and subsystem. No GPU model is prescribed;
 simulation requires a CUDA device supported by the installed build.</p>
@@ -3603,7 +3606,7 @@ simulation requires a CUDA device supported by the installed build.</p>
 <tbody>
 <tr>
 <td>Small</td>
-<td><code>anisotropic-cloth-small</code> (95)</td>
+<td><code>anisotropic-cloth-small</code> (53)</td>
 <td>Three procedural cloth sheets, 243 vertices / 384 triangles, no contact</td>
 <td style="text-align: right;">30</td>
 </tr>
@@ -3615,19 +3618,37 @@ simulation requires a CUDA device supported by the installed build.</p>
 </tr>
 <tr>
 <td>Standard</td>
-<td><code>mas-bunny</code> (89)</td>
+<td><code>mas-bunny</code> (47)</td>
 <td>One stiff FEM bunny with MAS and ground contact</td>
 <td style="text-align: right;">100</td>
 </tr>
 <tr>
+<td>Standard</td>
+<td><code>abd-fem-cube-stack</code> (48)</td>
+<td>Alternating affine and FEM cubes in a 4 by 4 stack with eight layers</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr>
+<td>Standard</td>
+<td><code>pinned-cloth</code> (49)</td>
+<td>High-resolution cloth suspended from two fixed corners</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr>
+<td>Standard</td>
+<td><code>twisting-bar</code> (50)</td>
+<td>FEM bar driven by rotating soft constraints with MAS</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr>
 <td>Stress</td>
-<td><code>stiff-gipc-case2</code> (88)</td>
+<td><code>stiff-gipc-case2</code> (46)</td>
 <td>Two FEM bunnies and high-resolution cloth</td>
 <td style="text-align: right;">250</td>
 </tr>
 <tr>
 <td>Stress</td>
-<td><code>cube-wall-cloth</code> (93)</td>
+<td><code>cube-wall-cloth</code> (51)</td>
 <td>1920 affine bodies and high-resolution cloth</td>
 <td style="text-align: right;">100</td>
 </tr>

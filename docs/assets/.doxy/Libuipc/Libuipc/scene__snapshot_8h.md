@@ -13,6 +13,7 @@
 * `#include <uipc/core/scene.h>`
 * `#include <uipc/geometry/geometry_commit.h>`
 * `#include <uipc/core/object_collection.h>`
+* `#include <optional>`
 
 
 

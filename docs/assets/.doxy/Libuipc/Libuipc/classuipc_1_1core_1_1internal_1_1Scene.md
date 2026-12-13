@@ -56,6 +56,7 @@ Inherits the following classes: std::enable_shared_from_this< Scene >
 |  auto & | [**animator**](#function-animator-12) () noexcept const<br> |
 |  auto & | [**animator**](#function-animator-22) () noexcept<br> |
 |  void | [**begin\_pending**](#function-begin_pending) () noexcept<br> |
+|  void | [**check\_animation\_mutation**](#function-check_animation_mutation) () const<br> |
 |  auto & | [**config**](#function-config-12) () noexcept const<br> |
 |  auto & | [**config**](#function-config-22) () noexcept<br> |
 |  auto & | [**constitution\_tabular**](#function-constitution_tabular-12) () noexcept const<br> |
@@ -70,6 +71,7 @@ Inherits the following classes: std::enable_shared_from_this< Scene >
 |  void | [**init**](#function-init) ([**internal::World**](classuipc_1_1core_1_1internal_1_1World.md) & world) <br> |
 |  bool | [**is\_pending**](#function-is_pending) () noexcept const<br> |
 |  bool | [**is\_started**](#function-is_started) () noexcept const<br> |
+|  const auto & | [**live\_objects**](#function-live_objects) () noexcept const<br> |
 |  auto & | [**objects**](#function-objects-12) () noexcept const<br> |
 |  auto & | [**objects**](#function-objects-22) () noexcept<br> |
 |  auto & | [**rest\_geometries**](#function-rest_geometries-12) () noexcept const<br> |
@@ -158,6 +160,19 @@ inline auto & uipc::core::internal::Scene::animator () noexcept
 
 ```C++
 void uipc::core::internal::Scene::begin_pending () noexcept
+```
+
+
+
+
+<hr>
+
+
+
+### function check\_animation\_mutation 
+
+```C++
+void uipc::core::internal::Scene::check_animation_mutation () const
 ```
 
 
@@ -351,6 +366,19 @@ inline bool uipc::core::internal::Scene::is_started () noexcept const
 
 
 
+### function live\_objects 
+
+```C++
+inline const auto & uipc::core::internal::Scene::live_objects () noexcept const
+```
+
+
+
+
+<hr>
+
+
+
 ### function objects [1/2]
 
 ```C++
@@ -482,6 +510,21 @@ uipc::core::internal::Scene::~Scene ()
 <hr>## Friends Documentation
 
 
+
+
+
+### friend AnimatorVisitor 
+
+```C++
+class uipc::core::internal::Scene::AnimatorVisitor (
+    backend::AnimatorVisitor
+) 
+```
+
+
+
+
+<hr>
 
 
 

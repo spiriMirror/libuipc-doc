@@ -3649,12 +3649,21 @@ solve and consumes <code>semi_implicit/enable</code> plus <code>K_min</code>, bu
 safe-path termination tolerance described below.</p>
 <h2 id="one-frame-from-outside-to-inside">One frame, from outside to inside</h2>
 <p>For each <code>world.advance()</code>, the CUDA backend performs a nonlinear solve. A
-Newton iteration assembles the global system, solves it with PCG, limits the
-step for contact, performs backtracking line search, and then asks every active
-tolerance checker whether it converged.</p>
-<p>The line search accepts the first trial whose total energy does not exceed the
-energy at the start of the step, halving the step after each rejected trial.
-With <code>line_search/cubic_refinement = 1</code> (default <code>0</code>), a step accepted after
+Newton iteration assembles the global system, solves it with PCG, and
+collects the resulting displacement. Both pipelines use this iteration's
+displacement for the tolerance check.</p>
+<p>IPC limits the step for contact, then halves it until the trial energy is
+at most <code>E0 + 1e-12 * abs(E0)</code>, where <code>E0</code> is the starting energy. This
+relative allowance covers roundoff near equilibrium and vanishes when
+the starting energy is zero. When the ordinary tolerance checks already
+pass, IPC accepts the first contact-limited step even if rounding masks a
+small energy decrease. Exhausting the trial budget restores the start of
+the Newton iteration, including its active contacts and contact energies.
+The frame reports <code>hit_line_search_limit = true</code>, <code>converged = false</code> and
+<code>last_line_search_alpha = 0</code>. Strict mode reports an engine error after
+the rollback. The rejected step never contributes to the semi-implicit
+weight.</p>
+<p>With <code>line_search/cubic_refinement = 1</code> (default <code>0</code>), a step accepted after
 at least one rejection is refined once: the solver evaluates the minimizer of
 the cubic that interpolates the start energy, the energy slope <code>g.dx</code> along
 the Newton step and the energies of the last rejected and the accepted trial,
