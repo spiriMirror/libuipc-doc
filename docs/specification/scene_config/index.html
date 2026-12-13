@@ -4119,7 +4119,7 @@ termination logic and tuning guidance.</p>
 <td>integer</td>
 <td><code>8</code></td>
 <td><code>&gt;= 1</code></td>
-<td>Maximum backtracking iterations per Newton step.</td>
+<td>Maximum trials in IPC or halvings after the initial full step in AL-IPC, per Newton iteration. Both retain the last finite trial on exhaustion.</td>
 </tr>
 <tr>
 <td><code>line_search/report_energy</code></td>
@@ -4437,7 +4437,7 @@ This is not an absolute tolerance on <span class="arithmatex">\(\|r\|\)</span>.<
 <td>flag</td>
 <td><code>0</code></td>
 <td><code>0</code>, <code>1</code></td>
-<td>Converts nonlinear/line-search limit warnings into errors in <code>engine.status()</code>. The world then reports <code>is_valid() == false</code>. Recommended for automated validation, not exploratory tuning.</td>
+<td>With <code>1</code>, exhausting Newton iterations without convergence records an error in <code>engine.status()</code> and makes the world invalid. Line-search limits remain warnings at either setting.</td>
 </tr>
 </tbody>
 </table>

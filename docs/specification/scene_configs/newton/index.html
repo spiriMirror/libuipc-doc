@@ -3657,12 +3657,18 @@ at most <code>E0 + 1e-12 * abs(E0)</code>, where <code>E0</code> is the starting
 relative allowance covers roundoff near equilibrium and vanishes when
 the starting energy is zero. When the ordinary tolerance checks already
 pass, IPC accepts the first contact-limited step even if rounding masks a
-small energy decrease. Exhausting the trial budget restores the start of
-the Newton iteration, including its active contacts and contact energies.
-The frame reports <code>hit_line_search_limit = true</code>, <code>converged = false</code> and
-<code>last_line_search_alpha = 0</code>. Strict mode reports an engine error after
-the rollback. The rejected step never contributes to the semi-implicit
-weight.</p>
+small energy decrease.</p>
+<p>IPC evaluates up to <code>line_search/max_iter</code> trials per Newton iteration
+(default 8, minimum 1). If none satisfies the energy test, IPC warns and
+accepts the last finite trial, including its contacts and energy. That
+trial can increase the energy. Its actual step length contributes to
+semi-implicit progress. If the stopping criteria still fail, the next
+Newton iteration starts at the retained position.</p>
+<p>Both pipelines report <code>hit_line_search_limit = true</code> for the rest of the
+frame, even if the solver subsequently converges. The field
+<code>last_line_search_alpha</code> tracks the most recent search's final step length.
+Strict mode leaves this behavior unchanged. It raises an iteration-limit
+error only when Newton exhausts its budget without converging.</p>
 <p>With <code>line_search/cubic_refinement = 1</code> (default <code>0</code>), a step accepted after
 at least one rejection is refined once: the solver evaluates the minimizer of
 the cubic that interpolates the start energy, the energy slope <code>g.dx</code> along
@@ -3727,11 +3733,10 @@ if <code>K_min &lt; 1</code>, AL-IPC uses an effective <code>K_min</code> of one
 <p>An AL CCD fraction is counted only when it is finite, clamped into <code>[0, 1]</code>,
 and greater than <code>contact/al-ipc/alpha_lower_bound</code>. A rejected tiny step does
 not create false termination progress.</p>
-<p>AL line search evaluates the final configured backtracking trial as well as
-the earlier ones. If every trial fails, it restores the exact recorded start
-point and ends that frame as non-converged; strict mode throws. This recovery
-prevents an energy-increasing trial from turning the next CCD query and active
-set into invalid data.</p>
+<p>AL-IPC first evaluates the full step, then allows up to <code>line_search/max_iter</code>
+halvings. When that budget runs out, the solver retains the last finite trial
+for the next inner Newton iteration. The usual outer CCD check still governs
+updates to the collision-free state. Both pipelines reject non-finite energy.</p>
 <h2 id="linear-solve">Linear solve</h2>
 <p><code>linear_system/tol_rate</code> compares the preconditioned residual against its
 initial value. Smaller values request a tighter solve, but an unnecessarily
@@ -3831,8 +3836,9 @@ captured operation is unsupported.</p>
 <li>Increase iteration limits only after understanding why the current limit is
    reached.</li>
 </ol>
-<p>For CI and regression scenes, enable <code>extras/strict_mode/enable</code> so an exhausted
-Newton or line-search budget becomes a failure instead of a warning.</p>
+<p>For CI and regression scenes, enable <code>extras/strict_mode/enable</code> to report
+Newton exhaustion as an error. Inspect <code>hit_line_search_limit</code> separately
+when a test needs to detect an exhausted line search.</p>
 <h2 id="example-a-scale-relative-stiff-fem-profile">Example: a scale-relative stiff-FEM profile</h2>
 <p>This profile mirrors the controls used by the stiff FEM and cloth samples. It
 is a starting point, not a universal preset.</p>

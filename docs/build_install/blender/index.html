@@ -4333,9 +4333,10 @@ position drives coupled to light cloth. It sets <code>newton/semi_implicit/enabl
 <code>linear_system/tol_rate=1e-6</code>, and <code>line_search/max_iter=32</code>. It does not alter
 time steps, materials, contact, pins or damping, and can be substantially slower.
 Changing the profile invalidates the bake; old default-profile caches remain valid.</p>
-<p>Sanity and strict solver checks are enabled. Strict mode reports iteration-limit
-failures, but is not itself a tighter convergence tolerance and does not disable
-semi-implicit early termination. The bake result records effective solver
+<p>Sanity and strict solver checks are enabled. Strict mode reports exhausted
+Newton iterations as an error. Line-search exhaustion remains a warning.
+Strict mode preserves the convergence tolerances and semi-implicit
+termination settings. The bake result records effective solver
 settings. With runtimes exposing <code>Engine.frame_stats()</code>, <code>solver_steps.jsonl</code>
 also records each substep's iteration counts, convergence and line-search limits.
 No new collision or buffer-allocation code is introduced.</p>

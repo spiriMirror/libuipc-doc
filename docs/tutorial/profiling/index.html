@@ -3722,8 +3722,12 @@ until the next completed advance.</p>
 <td>Total iterative-linear-solver iterations across all Newton solves.</td>
 </tr>
 <tr>
-<td><code>hit_newton_limit</code>, <code>hit_line_search_limit</code></td>
-<td>Whether any configured iteration ceiling was reached.</td>
+<td><code>hit_newton_limit</code></td>
+<td>Newton exhausted its budget without convergence. This is an engine error in strict mode.</td>
+</tr>
+<tr>
+<td><code>hit_line_search_limit</code></td>
+<td>At least one search retained its final trial on exhaustion. The frame can still complete and converge in either mode.</td>
 </tr>
 <tr>
 <td><code>last_line_search_alpha</code>, <code>last_ccd_toi</code>, <code>last_cfl_alpha</code></td>
