@@ -3555,6 +3555,13 @@
 <p>The root package continues to use scikit-build-core with Git-derived distribution
 metadata. Its existing CMake editable support is available; there is no custom
 <code>builder=xmake</code> backend or <code>python_editable</code> XMake option.</p>
+<p>Building a source archive without Git or sdist metadata uses the project
+version recorded in <code>pyproject.toml</code>. Use a full checkout for a version
+derived from the commit history. A locally staged wheel contains native
+code and must match the Python interpreter and platform used for the build.</p>
+<p>The installed package includes a <code>py.typed</code> marker and generated type stubs.
+Use <code>EngineStatus.Type.None_</code> for the empty status in Python expressions.
+The original <code>"None"</code> key remains available through <code>__members__</code>.</p>
 <h2 id="dependency-setup">Dependency setup</h2>
 <p>Create and activate a Python environment, then choose the build entry point.
 For example:</p>

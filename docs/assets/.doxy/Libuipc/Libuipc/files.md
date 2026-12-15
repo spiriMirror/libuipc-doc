@@ -82,6 +82,7 @@ Here is a list of all files with brief descriptions:
             * **file** [**unit.h**](unit_8h.md)     
             * **file** [**unordered\_map.h**](unordered__map_8h.md)     
             * **file** [**unordered\_set.h**](unordered__set_8h.md)     
+            * **file** [**utf8\_path.h**](utf8__path_8h.md)     
             * **file** [**vector.h**](vector_8h.md)     
             * **file** [**zip.h**](zip_8h.md)     
         * **dir** [**constitution**](dir_e6404e629433dfdedefe8b8f43f6234d.md)     

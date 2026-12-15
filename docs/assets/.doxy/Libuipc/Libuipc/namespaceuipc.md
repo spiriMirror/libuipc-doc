@@ -31,6 +31,7 @@
 | namespace | [**builtin**](namespaceuipc_1_1builtin.md) <br> |
 | namespace | [**constitution**](namespaceuipc_1_1constitution.md) <br> |
 | namespace | [**core**](namespaceuipc_1_1core.md) <br> |
+| namespace | [**detail**](namespaceuipc_1_1detail.md) <br> |
 | namespace | [**details**](namespaceuipc_1_1details.md) <br> |
 | namespace | [**diff\_sim**](namespaceuipc_1_1diff__sim.md) <br> |
 | namespace | [**geometry**](namespaceuipc_1_1geometry.md) <br> |

@@ -3839,6 +3839,12 @@ single slash-separated key:</p>
 <h2 id="creating-and-editing-a-configuration">Creating and editing a configuration</h2>
 <p>The usual path is to copy the defaults, change only what the scene needs, and
 then construct the scene.</p>
+<p>The constructor also accepts a partial JSON object. Omitted entries keep
+their defaults. Use nested keys, for example
+<code>Scene({"extras": {"strict_mode": {"enable": True}}})</code> in Python.
+The constructor rejects keys containing <code>/</code>, even inside a nested object.
+Use slash-separated paths such as <code>extras/strict_mode/enable</code> when querying
+the schema or calling <code>scene.config().find(...)</code>.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked id="__tabbed_2_1" name="__tabbed_2" type="radio"><input id="__tabbed_2_2" name="__tabbed_2" type="radio"><div class="tabbed-labels"><label for="__tabbed_2_1">C++</label><label for="__tabbed_2_2">Python</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
@@ -3896,12 +3902,16 @@ Unregistered values have no backend consumer; attach custom attributes to the
 appropriate geometry instead.</p>
 <h2 id="types-and-units">Types and units</h2>
 <ul>
-<li><code>flag</code> is stored as an integer (<code>0</code> or <code>1</code>); Python <code>False</code>/<code>True</code> is
-  accepted.</li>
+<li>Flags accept <code>False</code> and <code>True</code> as well as the integers <code>0</code> and <code>1</code>.
+  The schema marks these entries with <code>acceptsBoolean</code>. Storage uses
+  integers.</li>
+<li>Integer entries require JSON integers in the signed 32-bit range and must
+  also satisfy the limits in the tables below. A fractional iteration count
+  or an oversized integer raises an error before conversion.</li>
 <li>Length, time, velocity, acceleration, pressure, and density use SI units:
   m, s, m/s, m/s², Pa, and kg/m³.</li>
-<li>A vector is a three-component column vector. Python JSON therefore displays
-  gravity as <code>[[x], [y], [z]]</code>.</li>
+<li>Supply gravity as a three-row column vector <code>[[x], [y], [z]]</code> with one
+  finite number per row. Flat and row vectors raise an error.</li>
 <li>A selector must match one of the documented strings exactly. An unsupported
   selector is rejected by scene configuration validation. Optional collision
   selectors additionally depend on the build options described below.</li>

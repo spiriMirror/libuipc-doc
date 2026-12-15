@@ -173,6 +173,8 @@
 ## p
 
 * **propagate\_const\_t** ([**uipc**](namespaceuipc.md))
+* **path\_from\_utf8** ([**uipc::detail**](namespaceuipc_1_1detail.md))
+* **path\_to\_utf8** ([**uipc::detail**](namespaceuipc_1_1detail.md))
 * **point\_edge\_squared\_distance** ([**uipc::geometry**](namespaceuipc_1_1geometry.md))
 * **point\_point\_squared\_distance** ([**uipc::geometry**](namespaceuipc_1_1geometry.md))
 * **point\_triangle\_squared\_distance** ([**uipc::geometry**](namespaceuipc_1_1geometry.md))

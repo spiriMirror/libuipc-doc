@@ -169,6 +169,7 @@ Here are the classes, structs, unions and interfaces with brief descriptions:
             * **class** [**Engine**](classuipc_1_1core_1_1internal_1_1Engine.md)     
             * **class** [**Scene**](classuipc_1_1core_1_1internal_1_1Scene.md)     
             * **class** [**World**](classuipc_1_1core_1_1internal_1_1World.md)     
+    * **namespace** [**detail**](namespaceuipc_1_1detail.md)     
     * **namespace** [**details**](namespaceuipc_1_1details.md)     
         * **class** [**ScopedTimer**](classuipc_1_1details_1_1ScopedTimer.md)     
     * **namespace** [**diff\_sim**](namespaceuipc_1_1diff__sim.md)     

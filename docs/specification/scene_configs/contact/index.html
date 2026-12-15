@@ -3698,12 +3698,18 @@ tutorial code because it makes the intended material assignment visible.</p>
 <p><code>default_model(friction_rate, resistance, enable=True)</code> defines the fallback
 model for every contact-element pair without a specific row.</p>
 <ul>
-<li><code>friction_rate</code> is the Coulomb-style friction coefficient. Use <code>&gt;= 0</code>; set
-  <code>contact/friction/enable = 0</code> to remove friction terms globally.</li>
-<li><code>resistance</code> is contact stiffness in Pa. Larger values enforce a stronger
-  barrier but can worsen conditioning.</li>
+<li><code>friction_rate</code> is the Coulomb-style friction coefficient. It must be
+  finite and non-negative. Set <code>contact/friction/enable = 0</code> to remove
+  friction terms globally.</li>
+<li><code>resistance</code> is contact stiffness in Pa. It must be finite. Larger
+  positive values enforce a stronger barrier but can worsen conditioning.
+  A finite negative value selects adaptive stiffness.</li>
 <li><code>enable=False</code> disables the default pair response.</li>
 </ul>
+<p>Both <code>default_model</code> and <code>insert</code> validate these coefficients before
+changing the table. If you edit the underlying contact attributes directly,
+<code>scene.validate_config()</code>, <code>world.init(scene)</code> and scene snapshots check
+them again. Invalid coefficients prevent a scene from being saved.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked id="__tabbed_2_1" name="__tabbed_2" type="radio"><input id="__tabbed_2_2" name="__tabbed_2" type="radio"><div class="tabbed-labels"><label for="__tabbed_2_1">C++</label><label for="__tabbed_2_2">Python</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">

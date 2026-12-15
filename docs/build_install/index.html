@@ -3436,6 +3436,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="PyPI">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#check-the-published-wheels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check the published wheels
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -3553,6 +3570,16 @@ engine and therefore initializes the GPU:</p>
 <li>an NVIDIA driver below the packaged compatibility floor;</li>
 <li>no SASS/PTX image compatible with the GPU compute capability.</li>
 </ul>
+<h3 id="check-the-published-wheels">Check the published wheels</h3>
+<p>From a source checkout, run <code>python scripts/verify_pypi_release.py --version VERSION</code>
+with the numeric version, omitting the leading <code>v</code>. The command checks the
+CPython 3.10–3.14 matrix for Linux x86-64 and Windows AMD64 and reports missing
+or yanked wheels.</p>
+<p>To compare filenames and SHA256 digests with the original tested files,
+download the <code>pyuipc-batch-&lt;tag&gt;-&lt;commit&gt;</code> artifact from the first wheel
+workflow run for the tag and extract <code>manifest.json</code>. Add
+<code>--manifest manifest.json</code> to the command. This checks the index metadata.
+The CUDA probe above checks the installed package on your GPU.</p>
 <h2 id="development-build">Development Build</h2>
 <ul>
 <li><a href="dev_in_uv/">Development in UV</a></li>

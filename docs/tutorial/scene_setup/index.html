@@ -751,6 +751,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#workspaces-scene-files-and-checkpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workspaces, scene files, and checkpoints
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#choose-topology-constitution-and-constraints-together" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3541,6 +3552,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#workspaces-scene-files-and-checkpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workspaces, scene files, and checkpoints
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#choose-topology-constitution-and-constraints-together" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3697,6 +3719,21 @@ before reading positions/transforms or exporting that frame.</p>
   <figcaption>The montage shows successive retrieved frames of one tetrahedron, not multiple bodies in one scene.</figcaption>
 </figure>
 
+<h2 id="workspaces-scene-files-and-checkpoints">Workspaces, scene files, and checkpoints</h2>
+<p>Give each world its own writable engine workspace. The engine creates
+missing parent directories. Python accepts Unicode strings for workspace
+and scene file paths. For C++ string arguments, pass UTF-8 bytes. This also
+works on Windows when the system code page differs from UTF-8.</p>
+<p>Use <code>SceneIO(scene).save(filename)</code> and <code>SceneIO.load(filename)</code> for a full
+scene in <code>.json</code> or <code>.bson</code> format. To transfer just the changes, take a
+<code>SceneSnapshot</code> before editing and call <code>commit(reference, filename)</code> on the
+edited scene's <code>SceneIO</code>. Apply the file with <code>update(filename)</code> on a scene
+matching the reference. In Python, <code>commit</code>, <code>update</code>, and <code>update_from_json</code>
+return <code>None</code>. Call <code>commit_to_json(reference)</code> to obtain a dictionary.</p>
+<p>To resume a CUDA run, check that <code>world.dump()</code> succeeds. Restore the same
+scene layout and simulation settings, then call <code>world.recover(frame)</code> or
+<code>world.recover()</code> for the latest saved frame in that workspace. Check the
+return value before advancing.</p>
 <h2 id="choose-topology-constitution-and-constraints-together">Choose topology, constitution, and constraints together</h2>
 <table>
 <thead>
