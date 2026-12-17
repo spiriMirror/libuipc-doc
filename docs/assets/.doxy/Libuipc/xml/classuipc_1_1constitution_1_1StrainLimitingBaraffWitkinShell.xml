@@ -3,6 +3,7 @@
   <compounddef id="classuipc_1_1constitution_1_1StrainLimitingBaraffWitkinShell" kind="class" language="C++" prot="public">
     <compoundname>uipc::constitution::StrainLimitingBaraffWitkinShell</compoundname>
     <basecompoundref refid="classuipc_1_1constitution_1_1FiniteElementConstitution" prot="public" virt="non-virtual">uipc::constitution::FiniteElementConstitution</basecompoundref>
+    <includes refid="strain__limiting__baraff__witkin_8h" local="no">strain_limiting_baraff_witkin.h</includes>
     <sectiondef kind="private-type">
       <memberdef kind="typedef" id="classuipc_1_1constitution_1_1StrainLimitingBaraffWitkinShell_1abd157e92efd10593af6c0a4fca8267da" prot="private" static="no">
         <type><ref refid="classuipc_1_1constitution_1_1FiniteElementConstitution" kindref="compound">FiniteElementConstitution</ref></type>
@@ -16,7 +17,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="10" column="5" bodyfile="include/uipc/constitution/strain_limiting_baraff_witkin.h" bodystart="10" bodyend="-1"/>
+        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="13" column="5" bodyfile="include/uipc/constitution/strain_limiting_baraff_witkin.h" bodystart="13" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="private-attrib">
@@ -32,7 +33,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="55" column="10" bodyfile="include/uipc/constitution/strain_limiting_baraff_witkin.h" bodystart="55" bodyend="-1"/>
+        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="62" column="10" bodyfile="include/uipc/constitution/strain_limiting_baraff_witkin.h" bodystart="62" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -53,7 +54,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="13" column="5"/>
+        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="16" column="5"/>
       </memberdef>
       <memberdef kind="function" id="classuipc_1_1constitution_1_1StrainLimitingBaraffWitkinShell_1a4a45d99244ef519ced0f6386aa81e917" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -95,10 +96,23 @@
         <briefdescription>
         </briefdescription>
         <detaileddescription>
+<para>Set independent stretch along rest-frame axes a=(1,0) and b=(0,1), plus shear. Each stretch coefficient is E*(2r)/(1-nu^2). The Poisson inputs tune stiffness without coupling the two normal strains. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>strain_rate</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tensile stiffness (cubic energy term) = base stretch stiffness<itemizedlist>
+<listitem><para>strain_rate (default 100). Softer compression helps reduce membrane locking. </para>
+</listitem></itemizedlist>
+</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="19" column="10"/>
+        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="23" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classuipc_1_1constitution_1_1StrainLimitingBaraffWitkinShell_1a7d011e0e6761af3519b4b42f02c89b1a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -136,10 +150,23 @@
         <briefdescription>
         </briefdescription>
         <detaileddescription>
+<para>Set stretch and shear separately. Stretch uses twice the one-sided collision offset r. Shear is an independently calibrated 2D coefficient. Both stretch directions share one coefficient. Reapplication clears any independent b-direction override previously set by the overload above. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>strain_rate</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tensile stiffness (cubic energy term) = base stretch stiffness<itemizedlist>
+<listitem><para>strain_rate (default 100). Softer compression helps reduce membrane locking. </para>
+</listitem></itemizedlist>
+</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="32" column="10"/>
+        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="37" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classuipc_1_1constitution_1_1StrainLimitingBaraffWitkinShell_1ac84628e4f944f472742f23713cb954c4" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -174,10 +201,23 @@
         <briefdescription>
         </briefdescription>
         <detaileddescription>
+<para>Use one moduli pair for stretch and shear. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>strain_rate</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Tensile stiffness (cubic energy term) = base stretch stiffness<itemizedlist>
+<listitem><para>strain_rate (default 100). Softer compression helps reduce membrane locking. </para>
+</listitem></itemizedlist>
+</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="40" column="10" bodyfile="include/uipc/constitution/strain_limiting_baraff_witkin.h" bodystart="40" bodyend="47"/>
+        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="47" column="10" bodyfile="include/uipc/constitution/strain_limiting_baraff_witkin.h" bodystart="47" bodyend="54"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-static-func">
@@ -193,7 +233,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="49" column="17"/>
+        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="56" column="17"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="protected-func">
@@ -210,12 +250,13 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="52" column="17"/>
+        <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="59" column="17"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
+<para>Tensile stiffness (cubic energy term) = base stretch stiffness * strain_rate. This allows softer compression while resisting stretch, helping reduce membrane locking. The default strain_rate is 100. </para>
     </detaileddescription>
     <inheritancegraph>
       <node id="2">
@@ -253,7 +294,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="8" column="1" bodyfile="include/uipc/constitution/strain_limiting_baraff_witkin.h" bodystart="9" bodyend="56"/>
+    <location file="include/uipc/constitution/strain_limiting_baraff_witkin.h" line="11" column="1" bodyfile="include/uipc/constitution/strain_limiting_baraff_witkin.h" bodystart="12" bodyend="63"/>
     <listofallmembers>
       <member refid="classuipc_1_1constitution_1_1StrainLimitingBaraffWitkinShell_1a4a45d99244ef519ced0f6386aa81e917" prot="public" virt="non-virtual"><scope>uipc::constitution::StrainLimitingBaraffWitkinShell</scope><name>apply_to</name></member>
       <member refid="classuipc_1_1constitution_1_1StrainLimitingBaraffWitkinShell_1a7d011e0e6761af3519b4b42f02c89b1a" prot="public" virt="non-virtual"><scope>uipc::constitution::StrainLimitingBaraffWitkinShell</scope><name>apply_to</name></member>

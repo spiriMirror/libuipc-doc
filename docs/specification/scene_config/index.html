@@ -1384,6 +1384,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Effective-value precedence">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#contact-activation-distance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contact activation distance
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -3760,6 +3777,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Effective-value precedence">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#contact-activation-distance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contact activation distance
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -3835,6 +3869,7 @@ tools, agents, editors, and configuration generators.</p>
 single slash-separated key:</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>python<span class="w"> </span>-m<span class="w"> </span>uipc<span class="w"> </span>config-schema
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>python<span class="w"> </span>-m<span class="w"> </span>uipc<span class="w"> </span>config-schema<span class="w"> </span>contact/d_hat
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>python<span class="w"> </span>-m<span class="w"> </span>uipc<span class="w"> </span>config-schema<span class="w"> </span>contact/d_hat_relative
 </span></code></pre></div>
 <h2 id="creating-and-editing-a-configuration">Creating and editing a configuration</h2>
 <p>The usual path is to copy the defaults, change only what the scene needs, and
@@ -4171,14 +4206,14 @@ termination logic and tuning guidance.</p>
 <td>float, m</td>
 <td><code>0.01</code></td>
 <td><code>&gt; 0</code></td>
-<td>Absolute IPC activation distance.</td>
+<td>Absolute IPC activation distance. Set <code>d_hat_relative = 0.0</code> to use it. A positive relative value takes precedence.</td>
 </tr>
 <tr>
 <td><code>contact/d_hat_relative</code></td>
-<td>float</td>
+<td>float, dimensionless</td>
 <td><code>0.0</code></td>
-<td><code>&gt; 0</code> enables; <code>&lt;= 0</code> disables</td>
-<td>Overrides <code>d_hat</code> with <code>value * rest_scene_bbox_diagonal</code>.</td>
+<td><code>&gt; 0</code> enables, <code>&lt;= 0</code> disables</td>
+<td>A positive value overrides <code>d_hat</code> with this fraction of the initial scene bounding box diagonal. <a href="#contact-activation-distance">Switch modes</a>.</td>
 </tr>
 <tr>
 <td><code>contact/friction/enable</code></td>
@@ -4486,6 +4521,34 @@ the diagonal of the rest-scene bounding box:</p>
 scales. Absolute controls are easier to reason about when mesh units are known
 and stable. Do not enable both with the expectation that they are added: a
 positive relative value overrides the absolute value.</p>
+<h3 id="contact-activation-distance">Contact activation distance</h3>
+<p><strong>To use an absolute distance, set <code>d_hat_relative = 0.0</code> and set <code>d_hat</code> in meters.</strong>
+Changing only <code>d_hat</code> has no effect on the scene-wide activation distance
+while <code>d_hat_relative</code> is positive. Configure both before <code>world.init(scene)</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Settings</th>
+<th>Scene-wide activation distance for a 2 m initial diagonal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Defaults (<code>d_hat_relative = 0.0</code>, <code>d_hat = 0.01</code>)</td>
+<td>10 mm</td>
+</tr>
+<tr>
+<td><code>d_hat_relative = 0.001</code>, <code>d_hat = 0.001</code></td>
+<td>2 mm (0.001 times 2 m)</td>
+</tr>
+<tr>
+<td><code>d_hat_relative = 0.0</code>, <code>d_hat = 0.001</code></td>
+<td>1 mm</td>
+</tr>
+</tbody>
+</table>
+<p>The CUDA backend measures the initial scene bounding box once during
+initialization. Keep <code>d_hat</code> positive even when the relative value overrides it.</p>
 <h2 id="source-map">Source map</h2>
 <p>For audits and future documentation updates, the main implementation points
 are:</p>

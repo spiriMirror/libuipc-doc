@@ -863,6 +863,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#choosing-the-contact-activation-distance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing the contact activation distance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#how-the-contact-table-is-resolved" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3541,6 +3552,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#choosing-the-contact-activation-distance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing the contact activation distance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#how-the-contact-table-is-resolved" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3813,6 +3835,27 @@ the default rigid-rigid/rigid-ground model.</p>
 </table>
 <p>Grouping geometries under one object would not couple them mechanically.
 Contact couples them because their surfaces share an enabled table entry.</p>
+<h2 id="choosing-the-contact-activation-distance">Choosing the contact activation distance</h2>
+<p>A positive <code>d_hat_relative</code> takes priority over <code>d_hat</code>. For example,
+<code>d_hat_relative = 1e-3</code> uses 0.1% of the initial scene bounding box diagonal.
+To switch an existing configuration to <strong>1 mm</strong> before constructing the scene,
+set both fields.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked id="__tabbed_2_1" name="__tabbed_2" type="radio"><input id="__tabbed_2_2" name="__tabbed_2" type="radio"><div class="tabbed-labels"><label for="__tabbed_2_1">C++</label><label for="__tabbed_2_2">Python</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="language-cpp highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">config</span><span class="p">[</span><span class="s">"contact"</span><span class="p">][</span><span class="s">"d_hat_relative"</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.0</span><span class="p">;</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="n">config</span><span class="p">[</span><span class="s">"contact"</span><span class="p">][</span><span class="s">"d_hat"</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0.001</span><span class="p">;</span><span class="w">  </span><span class="c1">// Meters</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">config</span><span class="p">[</span><span class="s2">"contact"</span><span class="p">][</span><span class="s2">"d_hat_relative"</span><span class="p">]</span> <span class="o">=</span> <span class="mf">0.0</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="n">config</span><span class="p">[</span><span class="s2">"contact"</span><span class="p">][</span><span class="s2">"d_hat"</span><span class="p">]</span> <span class="o">=</span> <span class="mf">0.001</span>  <span class="c1"># Meters</span>
+</span></code></pre></div>
+</div>
+</div>
+</div>
+<p>New scenes default to an absolute distance of 0.01 m.
+See the <a href="../../specification/scene_config/#contact-activation-distance">comparison of both modes</a>.</p>
 <h2 id="how-the-contact-table-is-resolved">How the contact table is resolved</h2>
 <p><code>ContactTabular</code> is symmetric: inserting <code>(rigid, soft)</code> defines both lookup
 directions. Every geometry has one contact-element ID. An untagged geometry
@@ -3842,21 +3885,21 @@ uses the default element, while <code>create(name)</code> allocates a new elemen
 </table>
 <p>If a pair needs precise behavior, insert it explicitly rather than relying on
 fallback. For example:</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked id="__tabbed_2_1" name="__tabbed_2" type="radio"><input id="__tabbed_2_2" name="__tabbed_2" type="radio"><div class="tabbed-labels"><label for="__tabbed_2_1">C++</label><label for="__tabbed_2_2">Python</label></div>
+<div class="tabbed-set tabbed-alternate" data-tabs="3:2"><input checked id="__tabbed_3_1" name="__tabbed_3" type="radio"><input id="__tabbed_3_2" name="__tabbed_3" type="radio"><div class="tabbed-labels"><label for="__tabbed_3_1">C++</label><label for="__tabbed_3_2">Python</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<div class="language-cpp highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">table</span><span class="p">.</span><span class="n">insert</span><span class="p">(</span><span class="n">soft_contact</span><span class="p">,</span><span class="w"> </span><span class="n">rigid_contact</span><span class="p">,</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">             </span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">300.0</span><span class="n">_MPa</span><span class="p">,</span><span class="w"> </span><span class="nb">false</span><span class="p">);</span><span class="w"> </span><span class="c1">// disable this pair</span>
+<div class="language-cpp highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">table</span><span class="p">.</span><span class="n">insert</span><span class="p">(</span><span class="n">soft_contact</span><span class="p">,</span><span class="w"> </span><span class="n">rigid_contact</span><span class="p">,</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">             </span><span class="mf">0.0</span><span class="p">,</span><span class="w"> </span><span class="mf">300.0</span><span class="n">_MPa</span><span class="p">,</span><span class="w"> </span><span class="nb">false</span><span class="p">);</span><span class="w"> </span><span class="c1">// disable this pair</span>
 </span></code></pre></div>
 </div>
 <div class="tabbed-block">
-<div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">table</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>    <span class="n">soft_contact</span><span class="p">,</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>    <span class="n">rigid_contact</span><span class="p">,</span>
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>    <span class="n">friction_rate</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>    <span class="n">resistance</span><span class="o">=</span><span class="mf">300.0</span> <span class="o">*</span> <span class="n">MPa</span><span class="p">,</span>
-</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>    <span class="n">enable</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
-</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="p">)</span>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">table</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>    <span class="n">soft_contact</span><span class="p">,</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>    <span class="n">rigid_contact</span><span class="p">,</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>    <span class="n">friction_rate</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>    <span class="n">resistance</span><span class="o">=</span><span class="mf">300.0</span> <span class="o">*</span> <span class="n">MPa</span><span class="p">,</span>
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>    <span class="n">enable</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="p">)</span>
 </span></code></pre></div>
 </div>
 </div>

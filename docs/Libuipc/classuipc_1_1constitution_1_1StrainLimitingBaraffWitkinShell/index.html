@@ -3477,6 +3477,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#detailed-description" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Detailed Description
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#public-functions-documentation" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3615,6 +3626,10 @@
 
 <div><h1 id="class-uipcconstitutionstrainlimitingbaraffwitkinshell">Class uipc::constitution::StrainLimitingBaraffWitkinShell</h1>
 <p><a href="../annotated/"><strong>ClassList</strong></a> <strong>&gt;</strong> <a href="../namespaceuipc/"><strong>uipc</strong></a> <strong>&gt;</strong> <a href="../namespaceuipc_1_1constitution/"><strong>constitution</strong></a> <strong>&gt;</strong> <a href="./"><strong>StrainLimitingBaraffWitkinShell</strong></a></p>
+<p><a href="#detailed-description">More...</a></p>
+<ul>
+<li><code>#include &lt;strain_limiting_baraff_witkin.h&gt;</code></li>
+</ul>
 <p>Inherits the following classes: <a href="../classuipc_1_1constitution_1_1FiniteElementConstitution/">uipc::constitution::FiniteElementConstitution</a></p>
 <h2 id="public-functions">Public Functions</h2>
 <table>
@@ -3737,6 +3752,8 @@
 </tr>
 </tbody>
 </table>
+<h2 id="detailed-description">Detailed Description</h2>
+<p>Tensile stiffness (cubic energy term) = base stretch stiffness * strain_rate. This allows softer compression while resisting stretch, helping reduce membrane locking. The default strain_rate is 100. </p>
 <h2 id="public-functions-documentation">Public Functions Documentation</h2>
 <h3 id="function-strainlimitingbaraffwitkinshell">function StrainLimitingBaraffWitkinShell</h3>
 <div class="language-C++ highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">uipc</span><span class="o">::</span><span class="n">constitution</span><span class="o">::</span><span class="n">StrainLimitingBaraffWitkinShell</span><span class="o">::</span><span class="n">StrainLimitingBaraffWitkinShell</span><span class="w"> </span><span class="p">(</span>
@@ -3756,6 +3773,12 @@
 </span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">    </span><span class="n">Float</span><span class="w"> </span><span class="n">strain_rate</span><span class="o">=</span><span class="mf">100.0</span>
 </span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="p">)</span><span class="w"> </span><span class="k">const</span>
 </span></code></pre></div>
+<p>Set independent stretch along rest-frame axes a=(1,0) and b=(0,1), plus shear. Each stretch coefficient is E*(2r)/(1-nu^2). The Poisson inputs tune stiffness without coupling the two normal strains. </p>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li><code>strain_rate</code> Tensile stiffness (cubic energy term) = base stretch stiffness</li>
+<li>strain_rate (default 100). Softer compression helps reduce membrane locking. </li>
+</ul>
 <hr>
 
 <h3 id="function-apply_to-23">function apply_to [2/3]</h3>
@@ -3768,6 +3791,12 @@
 </span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="n">Float</span><span class="w"> </span><span class="n">strain_rate</span><span class="o">=</span><span class="mf">100.0</span>
 </span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="p">)</span><span class="w"> </span><span class="k">const</span>
 </span></code></pre></div>
+<p>Set stretch and shear separately. Stretch uses twice the one-sided collision offset r. Shear is an independently calibrated 2D coefficient. Both stretch directions share one coefficient. Reapplication clears any independent b-direction override previously set by the overload above. </p>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li><code>strain_rate</code> Tensile stiffness (cubic energy term) = base stretch stiffness</li>
+<li>strain_rate (default 100). Softer compression helps reduce membrane locking. </li>
+</ul>
 <hr>
 
 <h3 id="function-apply_to-33">function apply_to [3/3]</h3>
@@ -3779,6 +3808,12 @@
 </span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">    </span><span class="n">Float</span><span class="w"> </span><span class="n">strain_rate</span><span class="o">=</span><span class="mf">100.0</span>
 </span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="p">)</span><span class="w"> </span><span class="k">const</span>
 </span></code></pre></div>
+<p>Use one moduli pair for stretch and shear. </p>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li><code>strain_rate</code> Tensile stiffness (cubic energy term) = base stretch stiffness</li>
+<li>strain_rate (default 100). Softer compression helps reduce membrane locking. </li>
+</ul>
 <hr>
 <h2 id="public-static-functions-documentation">Public Static Functions Documentation</h2>
 <h3 id="function-default_config">function default_config</h3>

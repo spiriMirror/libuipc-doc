@@ -8,8 +8,9 @@
 
 
 
+[More...](#detailed-description)
 
-
+* `#include <strain_limiting_baraff_witkin.h>`
 
 
 
@@ -215,6 +216,13 @@ See [uipc::constitution::IConstitution](classuipc_1_1constitution_1_1IConstituti
 
 
 
+## Detailed Description
+
+
+Tensile stiffness (cubic energy term) = base stretch stiffness \* strain\_rate. This allows softer compression while resisting stretch, helping reduce membrane locking. The default strain\_rate is 100. 
+
+
+    
 ## Public Functions Documentation
 
 
@@ -251,6 +259,20 @@ void uipc::constitution::StrainLimitingBaraffWitkinShell::apply_to (
 
 
 
+Set independent stretch along rest-frame axes a=(1,0) and b=(0,1), plus shear. Each stretch coefficient is E\*(2r)/(1-nu^2). The Poisson inputs tune stiffness without coupling the two normal strains. 
+
+**Parameters:**
+
+
+* `strain_rate` Tensile stiffness (cubic energy term) = base stretch stiffness
+  * strain\_rate (default 100). Softer compression helps reduce membrane locking. 
+
+
+
+
+
+
+        
 
 <hr>
 
@@ -271,6 +293,20 @@ void uipc::constitution::StrainLimitingBaraffWitkinShell::apply_to (
 
 
 
+Set stretch and shear separately. Stretch uses twice the one-sided collision offset r. Shear is an independently calibrated 2D coefficient. Both stretch directions share one coefficient. Reapplication clears any independent b-direction override previously set by the overload above. 
+
+**Parameters:**
+
+
+* `strain_rate` Tensile stiffness (cubic energy term) = base stretch stiffness
+  * strain\_rate (default 100). Softer compression helps reduce membrane locking. 
+
+
+
+
+
+
+        
 
 <hr>
 
@@ -290,6 +326,20 @@ inline void uipc::constitution::StrainLimitingBaraffWitkinShell::apply_to (
 
 
 
+Use one moduli pair for stretch and shear. 
+
+**Parameters:**
+
+
+* `strain_rate` Tensile stiffness (cubic energy term) = base stretch stiffness
+  * strain\_rate (default 100). Softer compression helps reduce membrane locking. 
+
+
+
+
+
+
+        
 
 <hr>
 ## Public Static Functions Documentation
